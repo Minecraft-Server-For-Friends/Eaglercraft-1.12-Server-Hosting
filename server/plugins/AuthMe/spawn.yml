@@ -1,0 +1,14 @@
+spawn:
+  world: 'world'
+  x: 300
+  y: 69
+  z: 300
+  yaw: '10'
+  pitch: '10'
+firstspawn:
+  world: 'world'
+  x: 300
+  y: 69
+  z: 300
+  yaw: '10'
+  pitch: '10'

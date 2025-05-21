@@ -1,0 +1,1170 @@
+[05:32:20] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[05:32:20] [Server thread/INFO]: Loading properties
+[05:32:20] [Server thread/INFO]: Default game type: SURVIVAL
+[05:32:20] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[05:32:20] [Server thread/INFO]: Debug logging is disabled
+[05:32:20] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[05:32:20] [Server thread/INFO]: Using 4 threads for Netty based IO
+[05:32:21] [Server thread/INFO]: Generating keypair
+[05:32:21] [Server thread/INFO]: Starting Minecraft server on *:25565
+[05:32:21] [Server thread/INFO]: Using epoll channel type
+[05:32:21] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[05:32:21] [Server thread/INFO]: [AuthMe] Loading AuthMe v5.6.0-bCUSTOM
+[05:32:21] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[05:32:21] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[05:32:21] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[05:32:21] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[05:32:21] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[05:32:21] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[05:32:21] [Server thread/INFO]: Preparing level "world"
+[05:32:21] [Server thread/INFO]: -------- World Settings For [world] --------
+[05:32:21] [Server thread/INFO]: Mob Spawn Range: 4
+[05:32:21] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: Cane Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: Melon Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: Vine Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[05:32:21] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[05:32:21] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[05:32:21] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[05:32:21] [Server thread/INFO]: Random Lighting Updates: false
+[05:32:21] [Server thread/INFO]: Structure Info Saving: true
+[05:32:21] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[05:32:21] [Server thread/INFO]: Max TNT Explosions: 100
+[05:32:21] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[05:32:21] [Server thread/INFO]: View Distance: 5
+[05:32:21] [Server thread/INFO]: Item Despawn Rate: 6000
+[05:32:21] [Server thread/INFO]: Item Merge Radius: 2.5
+[05:32:21] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[05:32:21] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[05:32:21] [Server thread/INFO]: Experience Merge Radius: 3.0
+[05:32:21] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[05:32:21] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[05:32:22] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[05:32:22] [Server thread/INFO]: Mob Spawn Range: 4
+[05:32:22] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: Cane Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: Melon Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: Vine Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[05:32:22] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[05:32:22] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[05:32:22] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[05:32:22] [Server thread/INFO]: Random Lighting Updates: false
+[05:32:22] [Server thread/INFO]: Structure Info Saving: true
+[05:32:22] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[05:32:22] [Server thread/INFO]: Max TNT Explosions: 100
+[05:32:22] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[05:32:22] [Server thread/INFO]: View Distance: 5
+[05:32:22] [Server thread/INFO]: Item Despawn Rate: 6000
+[05:32:22] [Server thread/INFO]: Item Merge Radius: 2.5
+[05:32:22] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[05:32:22] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[05:32:22] [Server thread/INFO]: Experience Merge Radius: 3.0
+[05:32:22] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[05:32:22] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[05:32:22] [Server thread/INFO]: Preparing start region for level 0 (Seed: 1368512428608836368)
+[05:32:23] [Server thread/INFO]: Preparing spawn area: 5%
+[05:32:23] [Server thread/INFO]: Preparing start region for level 1 (Seed: 1368512428608836368)
+[05:32:23] [Server thread/INFO]: [AuthMe] Enabling AuthMe v5.6.0-bCUSTOM
+[05:32:24] [Server thread/INFO]: [AuthMe] SQLite Setup finished
+[05:32:24] [Server thread/INFO]: [AuthMe] No supported permissions system found! Permissions are disabled!
+[05:32:24] [Server thread/WARN]: [AuthMe] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[05:32:24] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[05:32:24] [Server thread/INFO]: Done (2.738s)! For help, type "help" or "?"
+[05:32:24] [Server thread/INFO]: Timings Reset
+[05:32:24] [Craft Scheduler Thread - 1/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[05:32:24] [Craft Scheduler Thread - 1/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[05:32:24] [Craft Scheduler Thread - 1/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[05:32:24] [Craft Scheduler Thread - 1/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[05:32:45] [User Authenticator #1/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[05:32:46] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:34608] logged in with entity id 33 at ([world]300.0, 69.0, 300.0)
+[05:32:51] [Craft Scheduler Thread - 4/INFO]: [AuthMe] The user EnderGoat2 has 23 accounts:
+[05:32:51] [Craft Scheduler Thread - 4/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, deathreaperxdlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher.
+[05:32:51] [Craft Scheduler Thread - 4/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[05:34:36] [User Authenticator #2/INFO]: UUID of player Big_Nuzzy_ is 52c04e2d-5c95-318f-b842-f0380a181424
+[05:34:36] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@4680059c[id=52c04e2d-5c95-318f-b842-f0380a181424,name=Big_Nuzzy_,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:50396): You are not whitelisted on this server!
+[05:34:36] [Server thread/INFO]: com.mojang.authlib.GameProfile@4680059c[id=52c04e2d-5c95-318f-b842-f0380a181424,name=Big_Nuzzy_,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:50396) lost connection: You are not whitelisted on this server!
+[05:34:40] [User Authenticator #2/INFO]: UUID of player Big_Nuzzy_ is 52c04e2d-5c95-318f-b842-f0380a181424
+[05:34:40] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@66628f18[id=52c04e2d-5c95-318f-b842-f0380a181424,name=Big_Nuzzy_,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:44654): You are not whitelisted on this server!
+[05:34:40] [Server thread/INFO]: com.mojang.authlib.GameProfile@66628f18[id=52c04e2d-5c95-318f-b842-f0380a181424,name=Big_Nuzzy_,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:44654) lost connection: You are not whitelisted on this server!
+[05:34:48] [User Authenticator #2/INFO]: UUID of player Big_Nuzzy_ is 52c04e2d-5c95-318f-b842-f0380a181424
+[05:34:48] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@701de6a4[id=52c04e2d-5c95-318f-b842-f0380a181424,name=Big_Nuzzy_,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:49938): You are not whitelisted on this server!
+[05:34:48] [Server thread/INFO]: com.mojang.authlib.GameProfile@701de6a4[id=52c04e2d-5c95-318f-b842-f0380a181424,name=Big_Nuzzy_,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:49938) lost connection: You are not whitelisted on this server!
+[05:47:37] [User Authenticator #3/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[05:47:37] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:48874] logged in with entity id 439 at ([world]300.0, 69.0, 300.0)
+[05:47:42] [Craft Scheduler Thread - 9/INFO]: [AuthMe] TabsOCE used the wrong password
+[05:47:43] [Server thread/INFO]: TabsOCE lost connection: Wrong password!
+[05:47:43] [Server thread/INFO]: TabsOCE left the game
+[05:47:43] [Server thread/WARN]: handleDisconnection() called twice
+[05:47:45] [User Authenticator #3/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[05:47:45] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:48878] logged in with entity id 573 at ([world]300.0, 69.0, 300.0)
+[05:47:50] [Craft Scheduler Thread - 10/INFO]: [AuthMe] The user TabsOCE has 23 accounts:
+[05:47:50] [Craft Scheduler Thread - 10/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, deathreaperxdlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher.
+[05:47:50] [Craft Scheduler Thread - 10/INFO]: [AuthMe] TabsOCE logged in 0:0:0:0:0:0:0:1%0
+[05:47:53] [Async Chat Thread - #0/INFO]: <TabsOCE> josh
+[05:47:55] [Async Chat Thread - #0/INFO]: <EnderGoat2> yes
+[05:48:00] [Async Chat Thread - #0/INFO]: <TabsOCE> can i make a offer to be admin
+[05:48:05] [Async Chat Thread - #0/INFO]: <EnderGoat2> what
+[05:48:09] [Async Chat Thread - #0/INFO]: <TabsOCE> listen
+[05:48:17] [Async Chat Thread - #0/INFO]: <TabsOCE> can i be admin under some conditions
+[05:48:31] [Async Chat Thread - #0/INFO]: <EnderGoat2> no
+[05:48:37] [Async Chat Thread - #0/INFO]: <EnderGoat2> but what are the conditions
+[05:48:54] [Async Chat Thread - #0/INFO]: <TabsOCE> like i cant abuse, i cant use commands without permissions, and i cant use creative also
+[05:49:07] [Async Chat Thread - #0/INFO]: <TabsOCE> if i do abuse u can ban me for 1 month
+[05:49:11] [Async Chat Thread - #0/INFO]: <EnderGoat2> then your not an admin
+[05:49:15] [Async Chat Thread - #0/INFO]: <TabsOCE> wha
+[05:49:33] [Async Chat Thread - #0/INFO]: <EnderGoat2> if you dont do comands of creative your not an admin
+[05:49:37] [Async Chat Thread - #0/INFO]: <EnderGoat2> silly
+[05:49:39] [Async Chat Thread - #0/INFO]: <TabsOCE> wait
+[05:49:44] [Async Chat Thread - #0/INFO]: <TabsOCE> what i mean is
+[05:49:53] [Async Chat Thread - #0/INFO]: <TabsOCE> i cant use commands withour ur permissions
+[05:49:59] [Async Chat Thread - #0/INFO]: <TabsOCE> or that will kinda be abusing yk?
+[05:50:04] [Async Chat Thread - #0/INFO]: <EnderGoat2> jjuhdfsgefhdrhusgfskjlhj
+[05:50:08] [Async Chat Thread - #0/INFO]: <EnderGoat2> rseghjdfdfsksdkjfegjbkjlzdf
+[05:50:09] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:11] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:12] [Async Chat Thread - #0/INFO]: <TabsOCE> and creative i dunno i will have it on a alt...
+[05:50:12] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...t
+[05:50:13] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...t
+[05:50:14] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...t
+[05:50:15] [Async Chat Thread - #0/INFO]: <TabsOCE> wtf
+[05:50:16] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:16] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:17] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:18] [Async Chat Thread - #0/INFO]: <TabsOCE> .
+[05:50:18] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:18] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:18] [Async Chat Thread - #0/INFO]: <TabsOCE> .
+[05:50:18] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:19] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:19] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:19] [Async Chat Thread - #0/INFO]: <TabsOCE> .
+[05:50:19] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:19] [Async Chat Thread - #0/INFO]: <TabsOCE> t
+[05:50:19] [Async Chat Thread - #0/INFO]: <TabsOCE> .t
+[05:50:20] [Async Chat Thread - #0/INFO]: <EnderGoat2> ...
+[05:50:20] [Async Chat Thread - #0/INFO]: <TabsOCE> gt
+[05:50:20] [Async Chat Thread - #0/INFO]: <TabsOCE> .gt
+[05:50:21] [Async Chat Thread - #0/INFO]: <TabsOCE> .t
+[05:50:21] [Async Chat Thread - #0/INFO]: <TabsOCE> t
+[05:50:21] [Async Chat Thread - #0/INFO]: <TabsOCE> t
+[05:50:21] [Async Chat Thread - #0/INFO]: <TabsOCE> t
+[05:50:21] [Async Chat Thread - #0/INFO]: <TabsOCE> .t
+[05:50:22] [Async Chat Thread - #0/INFO]: <TabsOCE> .t
+[05:50:22] [Async Chat Thread - #0/INFO]: <TabsOCE> .t
+[05:50:22] [Async Chat Thread - #0/INFO]: <TabsOCE> .t.t
+[05:50:22] [Server thread/INFO]: TabsOCE lost connection: Kicked for spamming
+[05:50:22] [Server thread/INFO]: TabsOCE left the game
+[05:50:22] [Server thread/WARN]: handleDisconnection() called twice
+[05:50:25] [User Authenticator #4/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[05:50:25] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:41882] logged in with entity id 913 at ([world]300.0, 69.0, 300.0)
+[05:50:32] [Craft Scheduler Thread - 14/INFO]: [AuthMe] The user TabsOCE has 23 accounts:
+[05:50:32] [Craft Scheduler Thread - 14/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, deathreaperxdlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher.
+[05:50:32] [Craft Scheduler Thread - 14/INFO]: [AuthMe] TabsOCE logged in 0:0:0:0:0:0:0:1%0
+[05:50:35] [Async Chat Thread - #0/INFO]: <TabsOCE> seriosly
+[05:50:40] [Async Chat Thread - #0/INFO]: <EnderGoat2> yes
+[05:50:41] [Async Chat Thread - #0/INFO]: <TabsOCE> KICKED FOR SPAMMING
+[05:50:41] [Async Chat Thread - #0/INFO]: <EnderGoat2> what
+[05:50:50] [Async Chat Thread - #0/INFO]: <TabsOCE> ...
+[05:51:01] [Async Chat Thread - #0/INFO]: <TabsOCE> well can i be admin pls
+[05:51:14] [Async Chat Thread - #0/INFO]: <TabsOCE> i would be a gud admin yk right
+[05:51:43] [Async Chat Thread - #0/INFO]: <EnderGoat2> We got a number one Victory RoyaleYeah, Fortnite, we 'bout to get down (get down)Ten kills on the board right now
+[05:51:49] [Async Chat Thread - #0/INFO]: <TabsOCE> ...
+[05:51:51] [Async Chat Thread - #0/INFO]: <TabsOCE> bru
+[05:51:51] [Async Chat Thread - #0/INFO]: <EnderGoat2> Just wiped out Tomato TownMy friend just got downedI revived him, now we're heading south-boundNow we're in the Pleasant Park streetsLook at the map, go to the marked sheet
+[05:51:59] [Async Chat Thread - #0/INFO]: <TabsOCE> ...
+[05:52:00] [Async Chat Thread - #0/INFO]: <EnderGoat2> Take me to your Xbox to play Fortnite todayYou can take me to Moisty Mire, but not Loot LakeI really love to Chug Jug with youWe can be pro Fortnite gamers
+[05:52:01] [Async Chat Thread - #0/INFO]: <TabsOCE> .
+[05:52:04] [Async Chat Thread - #0/INFO]: <TabsOCE> bru
+[05:52:08] [Async Chat Thread - #0/INFO]: <EnderGoat2> He says"Hey broski, you got some heals and a shield pot?""I need healing and I am only at one HP"Hey dude, sorry, I found nothing on this safariI checked the upstairs of that house but not the underneath yetThere's a chest that's just down there
+[05:52:15] [Async Chat Thread - #0/INFO]: <TabsOCE> BRU STOP
+[05:52:23] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[05:52:23] [Server thread/INFO]: EnderGoat2 left the game
+[05:52:57] [Async Chat Thread - #0/INFO]: <TabsOCE> gay
+[05:53:10] [Server thread/INFO]: TabsOCE lost connection: Disconnected
+[05:53:10] [Server thread/INFO]: TabsOCE left the game
+[05:59:21] [User Authenticator #5/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[05:59:22] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:46686] logged in with entity id 1140 at ([world]300.0, 69.0, 300.0)
+[05:59:51] [Craft Scheduler Thread - 20/INFO]: [AuthMe] EnderGoat2 used the wrong password
+[05:59:51] [Server thread/INFO]: EnderGoat2 lost connection: Wrong password!
+[05:59:51] [Server thread/INFO]: EnderGoat2 left the game
+[05:59:51] [Server thread/WARN]: handleDisconnection() called twice
+[06:00:27] [User Authenticator #6/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:00:28] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:58054] logged in with entity id 1210 at ([world]300.0, 69.0, 300.0)
+[06:00:31] [Craft Scheduler Thread - 24/INFO]: [AuthMe] The user EnderGoat2 has 23 accounts:
+[06:00:31] [Craft Scheduler Thread - 24/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, deathreaperxdlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher.
+[06:00:31] [Craft Scheduler Thread - 24/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:01:00] [User Authenticator #6/INFO]: UUID of player DeathReaperXDlol is 5a506bd8-e525-3b0c-8da1-101864acc373
+[06:01:00] [Server thread/INFO]: DeathReaperXDlol[/0:0:0:0:0:0:0:1%0:44882] logged in with entity id 1262 at ([world]300.0, 69.0, 300.0)
+[06:01:02] [Async Chat Thread - #2/INFO]: <EnderGoat2> hi
+[06:01:09] [Craft Scheduler Thread - 26/INFO]: [AuthMe] The user DeathReaperXDlol has 23 accounts:
+[06:01:09] [Craft Scheduler Thread - 26/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher.
+[06:01:09] [Craft Scheduler Thread - 26/INFO]: [AuthMe] DeathReaperXDlol logged in 0:0:0:0:0:0:0:1%0
+[06:01:15] [Async Chat Thread - #2/INFO]: <DeathReaperXDlol> sup josh
+[06:02:50] [User Authenticator #7/INFO]: UUID of player Craig is 5468e7c3-022b-3fe9-82ad-d61ec35b6237
+[06:02:50] [Server thread/INFO]: Craig[/0:0:0:0:0:0:0:1%0:56430] logged in with entity id 9280 at ([world]300.0, 69.0, 300.0)
+[06:02:55] [Craft Scheduler Thread - 29/INFO]: [AuthMe] The user Craig has 23 accounts:
+[06:02:55] [Craft Scheduler Thread - 29/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher.
+[06:02:55] [Craft Scheduler Thread - 29/INFO]: [AuthMe] Craig logged in 0:0:0:0:0:0:0:1%0
+[06:02:56] [Async Chat Thread - #3/INFO]: <DeathReaperXDlol> sup julian
+[06:02:57] [Async Chat Thread - #3/INFO]: <DeathReaperXDlol> btw josh
+[06:03:03] [Server thread/INFO]: Added Susan to the whitelist
+[06:03:08] [Async Chat Thread - #3/INFO]: <EnderGoat2> what
+[06:03:10] [Async Chat Thread - #3/INFO]: <DeathReaperXDlol> julian wants simon whitelisted
+[06:03:13] [Async Chat Thread - #3/INFO]: <Craig> hi
+[06:03:14] [Async Chat Thread - #3/INFO]: <EnderGoat2> ik
+[06:03:20] [Async Chat Thread - #3/INFO]: <DeathReaperXDlol> jj
+[06:03:20] [Async Chat Thread - #3/INFO]: <EnderGoat2> Susan?
+[06:03:21] [Async Chat Thread - #3/INFO]: <DeathReaperXDlol> kk
+[06:03:25] [Async Chat Thread - #3/INFO]: <Craig> is simon white listed
+[06:03:30] [Async Chat Thread - #3/INFO]: <DeathReaperXDlol> not yet hes abt to me
+[06:03:31] [Async Chat Thread - #3/INFO]: <DeathReaperXDlol> be
+[06:03:32] [Async Chat Thread - #3/INFO]: <EnderGoat2> username?
+[06:03:38] [Async Chat Thread - #3/INFO]: <Craig> cool
+[06:03:46] [Async Chat Thread - #3/INFO]: <EnderGoat2> username?
+[06:04:07] [Async Chat Thread - #3/INFO]: <EnderGoat2> what's his username
+[06:04:08] [Async Chat Thread - #3/INFO]: <Craig> whos josh
+[06:04:15] [Async Chat Thread - #3/INFO]: <EnderGoat2> simons
+[06:04:19] [User Authenticator #8/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[06:04:19] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:47716] logged in with entity id 16227 at ([world]300.0, 69.0, 300.0)
+[06:04:23] [Async Chat Thread - #3/INFO]: <Craig> Susan
+[06:04:26] [Async Chat Thread - #3/INFO]: <EnderGoat2> o
+[06:04:29] [Async Chat Thread - #3/INFO]: <EnderGoat2> ok
+[06:04:33] [Async Chat Thread - #3/INFO]: <EnderGoat2> already did
+[06:04:34] [Craft Scheduler Thread - 31/INFO]: [AuthMe] The user TabsOCE has 23 accounts:
+[06:04:34] [Craft Scheduler Thread - 31/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher.
+[06:04:34] [Craft Scheduler Thread - 31/INFO]: [AuthMe] TabsOCE logged in 0:0:0:0:0:0:0:1%0
+[06:04:37] [Async Chat Thread - #3/INFO]: <DeathReaperXDlol> josh, daniels has something to tell you
+[06:04:37] [Server thread/INFO]: TabsOCE issued server command: /changepas
+[06:04:40] [Async Chat Thread - #3/INFO]: <Craig> wait is ender goat josh
+[06:04:40] [Async Chat Thread - #3/INFO]: <EnderGoat2> ik
+[06:04:41] [Async Chat Thread - #3/INFO]: <DeathReaperXDlol> *daniel*
+[06:04:41] [Server thread/INFO]: TabsOCE issued server command: /changepass
+[06:04:48] [Async Chat Thread - #3/INFO]: <EnderGoat2> yup
+[06:04:57] [Async Chat Thread - #3/INFO]: <Craig> cool
+[06:06:23] [Server thread/INFO]: TabsOCE lost connection: Timed out
+[06:06:23] [Server thread/INFO]: TabsOCE left the game
+[06:06:55] [Server thread/INFO]: [Server] ello joshy
+[06:07:03] [Async Chat Thread - #4/INFO]: <EnderGoat2> hi
+[06:07:04] [Async Chat Thread - #4/INFO]: <DeathReaperXDlol> josh
+[06:07:08] [Async Chat Thread - #4/INFO]: <DeathReaperXDlol> am i allowed to do this
+[06:07:13] [Async Chat Thread - #4/INFO]: <EnderGoat2> borderline
+[06:07:17] [Server thread/INFO]: Unknown command. Type "/help" for help.
+[06:07:26] [Server thread/INFO]: [Server] if dash doesnt leave in the next 10 seconds hes a peda
+[06:07:31] [User Authenticator #9/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[06:07:31] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:57156] logged in with entity id 32008 at ([world]300.0, 69.0, 300.0)
+[06:07:32] [Server thread/INFO]: [Server] *pedo*
+[06:07:36] [Craft Scheduler Thread - 35/INFO]: [AuthMe] The user TabsOCE has 23 accounts:
+[06:07:36] [Craft Scheduler Thread - 35/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher.
+[06:07:36] [Craft Scheduler Thread - 35/INFO]: [AuthMe] TabsOCE logged in 0:0:0:0:0:0:0:1%0
+[06:07:37] [Async Chat Thread - #4/INFO]: <Craig> whos server
+[06:07:41] [Async Chat Thread - #4/INFO]: <DeathReaperXDlol> its joshes
+[06:07:50] [Server thread/INFO]: TabsOCE issued server command: /changepassword
+[06:07:53] [Server thread/INFO]: EnderGoat2 issued server command: /say isn't a harmful comand but using it to extort people isn't alowed
+[06:08:03] [Async Chat Thread - #4/INFO]: <EnderGoat2> ./say isn't a harmful comand but using it to extort people isn't alowed
+[06:08:03] [Craft Scheduler Thread - 37/INFO]: [AuthMe] TabsOCE changed his password
+[06:08:13] [Async Chat Thread - #4/INFO]: <EnderGoat2> ok henry
+[06:08:15] [Async Chat Thread - #4/INFO]: <TabsOCE> josh can i be a admin?
+[06:08:17] [Async Chat Thread - #4/INFO]: <DeathReaperXDlol> what?
+[06:08:23] [Async Chat Thread - #4/INFO]: <EnderGoat2> nope
+[06:08:24] [Async Chat Thread - #4/INFO]: <DeathReaperXDlol> so am i allowed to say that josh
+[06:08:32] [Async Chat Thread - #4/INFO]: <EnderGoat2> first one yes
+[06:08:36] [Async Chat Thread - #4/INFO]: <EnderGoat2> second one no
+[06:08:36] [Async Chat Thread - #4/INFO]: <DeathReaperXDlol> YAYYYYY
+[06:08:40] [Async Chat Thread - #4/INFO]: <DeathReaperXDlol> aw
+[06:08:55] [Async Chat Thread - #4/INFO]: <TabsOCE> kys josh
+[06:08:58] [Async Chat Thread - #4/INFO]: <EnderGoat2> youre not allowed to use it for personal gain
+[06:09:02] [Async Chat Thread - #4/INFO]: <DeathReaperXDlol> okiii
+[06:09:17] [Server thread/INFO]: [Server] whoever is dies is a muffin fr
+[06:09:31] [Server thread/INFO]: Craig issued server command: /say i like men
+[06:09:34] [Async Chat Thread - #4/INFO]: <EnderGoat2> i almost just died
+[06:09:34] [Server thread/INFO]: [Server] i meant whoever dies is a muffie oops .-.
+[06:09:51] [Server thread/INFO]: [Server] wtf julian why did u type /say i like men NAH
+[06:10:01] [User Authenticator #10/INFO]: UUID of player balls2 is d6f91123-1003-3904-a0e3-340245928d2b
+[06:10:01] [Server thread/INFO]: balls2[/0:0:0:0:0:0:0:1%0:41994] logged in with entity id 44231 at ([world]300.0, 69.0, 300.0)
+[06:10:10] [Craft Scheduler Thread - 39/INFO]: [AuthMe] The user balls2 has 23 accounts:
+[06:10:10] [Craft Scheduler Thread - 39/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher.
+[06:10:10] [Craft Scheduler Thread - 39/INFO]: [AuthMe] balls2 logged in 0:0:0:0:0:0:0:1%0
+[06:11:19] [Server thread/INFO]: balls2 lost connection: Disconnected
+[06:11:19] [Server thread/INFO]: balls2 left the game
+[06:11:27] [Server thread/INFO]: [Server] imaginary technique fake girlfriend aka daniel fr
+[06:11:33] [Async Chat Thread - #5/INFO]: <TabsOCE> bitch
+[06:12:06] [Server thread/INFO]: [Server] wait shit mb bobby is daniels girlfriend MB GNG
+[06:12:07] [Server thread/INFO]: Craig has made the advancement [Isn't It Iron Pick]
+[06:12:10] [Server thread/INFO]: TabsOCE has made the advancement [Diamonds!]
+[06:12:22] [Async Chat Thread - #5/INFO]: <EnderGoat2> ok its getting anoying now
+[06:12:27] [Async Chat Thread - #5/INFO]: <DeathReaperXDlol> okay okay
+[06:12:46] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[06:12:46] [Server thread/INFO]: EnderGoat2 left the game
+[06:13:08] [User Authenticator #11/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:13:08] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:36420] logged in with entity id 58306 at ([world]300.0, 69.0, 300.0)
+[06:13:13] [Craft Scheduler Thread - 44/INFO]: [AuthMe] The user EnderGoat2 has 23 accounts:
+[06:13:13] [Craft Scheduler Thread - 44/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher.
+[06:13:13] [Craft Scheduler Thread - 44/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:13:16] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[06:13:16] [Server thread/INFO]: EnderGoat2 left the game
+[06:13:30] [User Authenticator #11/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:13:30] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:60122] logged in with entity id 59438 at ([world]300.0, 69.0, 300.0)
+[06:13:34] [Craft Scheduler Thread - 46/INFO]: [AuthMe] The user EnderGoat2 has 23 accounts:
+[06:13:34] [Craft Scheduler Thread - 46/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher.
+[06:13:34] [Craft Scheduler Thread - 46/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:15:01] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[06:15:01] [Server thread/INFO]: EnderGoat2 left the game
+[06:16:32] [User Authenticator #12/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:16:32] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:57554] logged in with entity id 74452 at ([world]300.0, 69.0, 300.0)
+[06:16:40] [Craft Scheduler Thread - 49/INFO]: [AuthMe] The user EnderGoat2 has 23 accounts:
+[06:16:40] [Craft Scheduler Thread - 49/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher.
+[06:16:40] [Craft Scheduler Thread - 49/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:16:54] [Async Chat Thread - #6/INFO]: <DeathReaperXDlol> josh
+[06:16:59] [Async Chat Thread - #6/INFO]: <DeathReaperXDlol> whitelist daniels brother
+[06:17:00] [Async Chat Thread - #6/INFO]: <EnderGoat2> yes
+[06:17:05] [Async Chat Thread - #6/INFO]: <EnderGoat2> ok
+[06:17:09] [Async Chat Thread - #6/INFO]: <TabsOCE> his name is
+[06:17:09] [Async Chat Thread - #6/INFO]: <EnderGoat2> username?
+[06:17:12] [Async Chat Thread - #6/INFO]: <TabsOCE> W4T3R
+[06:17:25] [Async Chat Thread - #6/INFO]: <Craig> whats bobbys user
+[06:17:33] [Async Chat Thread - #6/INFO]: <TabsOCE> gaypornnigger
+[06:17:35] [Async Chat Thread - #6/INFO]: <EnderGoat2> bobsta
+[06:17:40] [Async Chat Thread - #6/INFO]: <TabsOCE> bobsta00
+[06:17:40] [Async Chat Thread - #6/INFO]: <Craig> cool
+[06:17:46] [Async Chat Thread - #6/INFO]: <Craig> also whos tabs
+[06:17:51] [Async Chat Thread - #6/INFO]: <EnderGoat2> daniel
+[06:17:51] [Async Chat Thread - #6/INFO]: <Craig> i have no idea who everyone is
+[06:17:51] [User Authenticator #13/INFO]: UUID of player Susan is f483b826-77f9-3d2a-b999-b063d0276d33
+[06:17:51] [Server thread/INFO]: Susan[/0:0:0:0:0:0:0:1%0:36520] logged in with entity id 81020 at ([world]300.0, 69.0, 300.0)
+[06:17:55] [Async Chat Thread - #6/INFO]: <Craig> eyyyyy
+[06:17:55] [Async Chat Thread - #6/INFO]: <TabsOCE> yea
+[06:18:00] [Async Chat Thread - #6/INFO]: <DeathReaperXDlol> ooo simon joined
+[06:18:01] [Async Chat Thread - #6/INFO]: <DeathReaperXDlol> PEAK
+[06:18:03] [Server thread/INFO]: [AuthMe] Susan registered 0:0:0:0:0:0:0:1%0
+[06:18:03] [Craft Scheduler Thread - 53/INFO]: [AuthMe] The user Susan has 24 accounts:
+[06:18:03] [Craft Scheduler Thread - 53/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan.
+[06:18:03] [Craft Scheduler Thread - 53/INFO]: [AuthMe] Susan logged in 0:0:0:0:0:0:0:1%0
+[06:18:06] [Async Chat Thread - #6/INFO]: <Susan> hello
+[06:18:16] [Server thread/INFO]: Craig issued server command: /tell Susan 773 76 1042
+[06:18:28] [Server thread/INFO]: Susan issued server command: /r does this work
+[06:18:29] [Server thread/INFO]: Craig issued server command: /tell Susan wanna call?
+[06:18:42] [Server thread/INFO]: Susan issued server command: /msg Craig omw. sure
+[06:19:01] [Server thread/INFO]: Craig issued server command: /tell susan gimme a sec to get set up for call
+[06:19:06] [Server thread/INFO]: Susan issued server command: /msg I can't talk tho
+[06:19:06] [Server thread/INFO]: [Susan: Player 'I' cannot be found]
+[06:19:13] [Server thread/INFO]: Susan issued server command: /msg Craig I can't talk tho
+[06:20:05] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[06:20:05] [Server thread/INFO]: EnderGoat2 left the game
+[06:20:44] [User Authenticator #14/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:20:44] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:43088] logged in with entity id 95456 at ([world]300.0, 69.0, 300.0)
+[06:20:52] [Craft Scheduler Thread - 56/INFO]: [AuthMe] The user EnderGoat2 has 24 accounts:
+[06:20:52] [Craft Scheduler Thread - 56/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan.
+[06:20:52] [Craft Scheduler Thread - 56/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:20:59] [Server thread/INFO]: Craig issued server command: /tell Susan wdym
+[06:21:10] [Server thread/INFO]: Susan issued server command: /msg Craig my dad has a meeting rn
+[06:21:20] [Server thread/INFO]: Craig issued server command: /tell Susan if you can't talk then no point honestly
+[06:21:27] [Server thread/INFO]: Susan issued server command: /msg Craig ok
+[06:21:50] [Server thread/INFO]: Susan has made the advancement [Stone Age]
+[06:21:57] [Server thread/INFO]: Susan has made the advancement [Getting an Upgrade]
+[06:22:29] [Server thread/INFO]: Craig issued server command: /tell Susan
+[06:22:40] [Server thread/INFO]: Craig issued server command: /tell Susan where u at
+[06:22:46] [Server thread/INFO]: Susan issued server command: /msg Craig spawn
+[06:22:58] [Server thread/INFO]: Susan issued server command: /msg Craig I found iron so I
+[06:23:06] [Server thread/INFO]: Susan issued server command: /msg Craig am gearing up first
+[06:23:13] [Server thread/INFO]: Craig issued server command: /tell Susan u coming in my direction tho?
+[06:23:22] [Server thread/INFO]: Susan issued server command: /msg Craig yeah
+[06:23:33] [User Authenticator #15/INFO]: UUID of player balls2 is d6f91123-1003-3904-a0e3-340245928d2b
+[06:23:33] [Server thread/INFO]: balls2[/0:0:0:0:0:0:0:1%0:42484] logged in with entity id 109668 at ([world]300.0, 69.0, 300.0)
+[06:23:41] [Craft Scheduler Thread - 59/INFO]: [AuthMe] The user balls2 has 24 accounts:
+[06:23:41] [Craft Scheduler Thread - 59/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan.
+[06:23:41] [Craft Scheduler Thread - 59/INFO]: [AuthMe] balls2 logged in 0:0:0:0:0:0:0:1%0
+[06:24:10] [Server thread/INFO]: Susan has made the advancement [Acquire Hardware]
+[06:24:18] [Server thread/INFO]: Craig issued server command: /tell susan i have iron pic shield and bucket
+[06:24:31] [Server thread/INFO]: Craig issued server command: /tell Susan and 3 spare iron
+[06:24:45] [Server thread/INFO]: Craig issued server command: /tell susan
+[06:24:45] [Server thread/INFO]: Susan issued server command: /msg Craig I have loads
+[06:24:51] [Server thread/INFO]: Susan issued server command: /msg Craig like 20
+[06:24:55] [Server thread/INFO]: Craig issued server command: /tell susan wanna meet at like 400 400
+[06:25:07] [Server thread/INFO]: Susan issued server command: /msg Craig ok
+[06:25:11] [Server thread/INFO]: Craig issued server command: /tell susan or maybe closer
+[06:25:17] [Server thread/INFO]: Craig issued server command: /lets go 500 500
+[06:25:30] [Async Chat Thread - #7/INFO]: <TabsOCE> OW
+[06:25:31] [Server thread/INFO]: Craig issued server command: /tell susan lets go 500 500
+[06:25:34] [Async Chat Thread - #7/INFO]: <TabsOCE> I ALMOST DIE
+[06:25:37] [Async Chat Thread - #7/INFO]: <TabsOCE> no fun
+[06:25:39] [User Authenticator #16/INFO]: UUID of player W4T3R is 9da170f3-41b9-3c76-996c-002dce0c9f56
+[06:25:39] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@69414722[id=9da170f3-41b9-3c76-996c-002dce0c9f56,name=W4T3R,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:34364): You are not whitelisted on this server!
+[06:25:39] [Server thread/INFO]: com.mojang.authlib.GameProfile@69414722[id=9da170f3-41b9-3c76-996c-002dce0c9f56,name=W4T3R,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:34364) lost connection: You are not whitelisted on this server!
+[06:25:43] [Server thread/INFO]: Susan issued server command: /msg Craig I'm still caving so I might me a min
+[06:25:49] [Async Chat Thread - #7/INFO]: <TabsOCE> josh did u whitelist terry
+[06:25:50] [Async Chat Thread - #7/INFO]: <balls2> Poo
+[06:26:11] [Async Chat Thread - #7/INFO]: <EnderGoat2> BIG TALL MAN GAVE ME BALLS
+[06:26:14] [Server thread/INFO]: Added W4T3R to the whitelist
+[06:26:30] [Async Chat Thread - #7/INFO]: <Susan> oh that's good
+[06:26:37] [User Authenticator #16/INFO]: UUID of player W4T3R is 9da170f3-41b9-3c76-996c-002dce0c9f56
+[06:26:37] [Server thread/INFO]: W4T3R[/0:0:0:0:0:0:0:1%0:60906] logged in with entity id 125811 at ([world]300.0, 69.0, 300.0)
+[06:26:44] [Async Chat Thread - #7/INFO]: <Susan> are we going for a speedrun or just playing?
+[06:26:49] [Async Chat Thread - #7/INFO]: <TabsOCE> just playing
+[06:26:56] [Async Chat Thread - #7/INFO]: <EnderGoat2> end isn't open yet
+[06:26:57] [Server thread/INFO]: [AuthMe] W4T3R registered 0:0:0:0:0:0:0:1%0
+[06:26:57] [Craft Scheduler Thread - 62/INFO]: [AuthMe] The user W4T3R has 25 accounts:
+[06:26:57] [Craft Scheduler Thread - 62/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:26:57] [Craft Scheduler Thread - 62/INFO]: [AuthMe] W4T3R logged in 0:0:0:0:0:0:0:1%0
+[06:27:13] [Async Chat Thread - #7/INFO]: <Susan> open???
+[06:27:18] [Async Chat Thread - #7/INFO]: <TabsOCE> is not open
+[06:27:28] [Async Chat Thread - #7/INFO]: <EnderGoat2> end portals wort work
+[06:27:31] [Async Chat Thread - #7/INFO]: <Susan> ok
+[06:27:40] [Server thread/INFO]: Susan has made the advancement [Isn't It Iron Pick]
+[06:27:46] [Async Chat Thread - #7/INFO]: <Craig> yeah no elytra :(
+[06:27:53] [Server thread/INFO]: W4T3R has made the advancement [We Need to Go Deeper]
+[06:28:25] [Server thread/INFO]: Susan issued server command: /msg Craig 500 500 is in the ocean
+[06:28:33] [Async Chat Thread - #7/INFO]: <EnderGoat2> where is bro going
+[06:28:38] [Async Chat Thread - #7/INFO]: <TabsOCE> who?
+[06:28:41] [Async Chat Thread - #7/INFO]: <EnderGoat2> W4T3R
+[06:28:46] [Async Chat Thread - #7/INFO]: <EnderGoat2> he went nether
+[06:28:48] [Server thread/INFO]: Craig issued server command: /tell Susan people have definatly been in this quadrant
+[06:28:48] [Async Chat Thread - #7/INFO]: <TabsOCE> how do u know where he is?????
+[06:28:52] [Async Chat Thread - #7/INFO]: <TabsOCE> ADMIN ABUSE
+[06:28:53] [Async Chat Thread - #7/INFO]: <EnderGoat2> hasn't gone back
+[06:29:01] [Async Chat Thread - #7/INFO]: <EnderGoat2> im at spawn retrd
+[06:29:02] [Async Chat Thread - #7/INFO]: <TabsOCE> wdym
+[06:29:07] [Async Chat Thread - #7/INFO]: <TabsOCE> ur a retard
+[06:29:22] [Async Chat Thread - #7/INFO]: <EnderGoat2> he went in the spawn portal
+[06:29:24] [Async Chat Thread - #7/INFO]: <EnderGoat2> shame
+[06:29:27] [Server thread/INFO]: Craig issued server command: /tell susan i found someones base
+[06:29:29] [Async Chat Thread - #7/INFO]: <EnderGoat2> was gona give loot
+[06:29:32] [Async Chat Thread - #7/INFO]: <TabsOCE> yea no shit sherlock
+[06:29:35] [Server thread/INFO]: Susan issued server command: /msg Craig where?
+[06:29:39] [Async Chat Thread - #7/INFO]: <TabsOCE> how else would he go into the nether
+[06:29:39] [Server thread/INFO]: Craig issued server command: /tell susan come to 620 620
+[06:29:51] [Async Chat Thread - #7/INFO]: <TabsOCE> within the first 10 seconds of joining the server
+[06:29:58] [Async Chat Thread - #7/INFO]: <EnderGoat2> he's probably going to mihirs old base
+[06:30:00] [Server thread/INFO]: Susan has made the advancement [Suit Up]
+[06:30:05] [Async Chat Thread - #7/INFO]: <DeathReaperXDlol> unlikely
+[06:30:07] [Async Chat Thread - #7/INFO]: <DeathReaperXDlol> he doesnt even know
+[06:30:09] [Async Chat Thread - #7/INFO]: <EnderGoat2> W4T3R its raided
+[06:30:20] [Async Chat Thread - #7/INFO]: <DeathReaperXDlol> bruh terry doesnt EVEN KNOW where it is
+[06:30:23] [Server thread/INFO]: TabsOCE lost connection: Disconnected
+[06:30:23] [Server thread/INFO]: TabsOCE left the game
+[06:30:34] [Async Chat Thread - #7/INFO]: <EnderGoat2> its not that hard to follow the nether travel path
+[06:30:34] [Server thread/INFO]: W4T3R has made the advancement [Stone Age]
+[06:30:43] [Server thread/INFO]: Craig issued server command: /tell susan come to 600 550
+[06:30:43] [Async Chat Thread - #7/INFO]: <EnderGoat2> thats why its raided
+[06:30:57] [Server thread/INFO]: W4T3R has made the advancement [Getting an Upgrade]
+[06:31:08] [Server thread/INFO]: Susan issued server command: /msg Craig I'm getting a boat
+[06:31:22] [User Authenticator #17/INFO]: UUID of player bobsta00 is 69c92957-35a2-35fc-81eb-bfe355e60dea
+[06:31:22] [Server thread/INFO]: bobsta00[/0:0:0:0:0:0:0:1%0:39750] logged in with entity id 147154 at ([world]300.0, 69.0, 300.0)
+[06:31:24] [Server thread/INFO]: Susan has made the advancement [Monster Hunter]
+[06:31:27] [Craft Scheduler Thread - 66/INFO]: [AuthMe] The user bobsta00 has 25 accounts:
+[06:31:27] [Craft Scheduler Thread - 66/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:31:27] [Craft Scheduler Thread - 66/INFO]: [AuthMe] bobsta00 logged in 0:0:0:0:0:0:0:1%0
+[06:31:36] [Async Chat Thread - #7/INFO]: <bobsta00> hey josh
+[06:31:46] [Async Chat Thread - #7/INFO]: <bobsta00> ik i havnt asked before buttt
+[06:31:51] [Async Chat Thread - #7/INFO]: <bobsta00> can i get admin
+[06:31:59] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[06:31:59] [Server thread/INFO]: EnderGoat2 left the game
+[06:32:03] [Async Chat Thread - #7/INFO]: <bobsta00> what the sigm
+[06:32:17] [Server thread/INFO]: balls2 lost connection: Disconnected
+[06:32:17] [Server thread/INFO]: balls2 left the game
+[06:32:34] [Server thread/INFO]: Craig issued server command: /tell susan i have no idea what kind of farm but def a farm
+[06:32:36] [Server thread/INFO]: Susan issued server command: /msg Craig at the village right?
+[06:32:41] [User Authenticator #18/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:32:41] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:43012] logged in with entity id 153669 at ([world]300.0, 69.0, 300.0)
+[06:32:45] [User Authenticator #18/INFO]: UUID of player balls2 is d6f91123-1003-3904-a0e3-340245928d2b
+[06:32:45] [Server thread/INFO]: balls2[/0:0:0:0:0:0:0:1%0:43020] logged in with entity id 154066 at ([world]300.0, 69.0, 300.0)
+[06:32:46] [Craft Scheduler Thread - 71/INFO]: [AuthMe] The user EnderGoat2 has 25 accounts:
+[06:32:46] [Craft Scheduler Thread - 71/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:32:46] [Craft Scheduler Thread - 71/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:32:48] [Async Chat Thread - #7/INFO]: <bobsta00> so josh
+[06:32:53] [Craft Scheduler Thread - 72/INFO]: [AuthMe] The user balls2 has 25 accounts:
+[06:32:53] [Craft Scheduler Thread - 72/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:32:53] [Craft Scheduler Thread - 72/INFO]: [AuthMe] balls2 logged in 0:0:0:0:0:0:0:1%0
+[06:32:54] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[06:32:54] [Server thread/INFO]: EnderGoat2 left the game
+[06:33:24] [Server thread/INFO]: Susan issued server command: /msg Craig creeper
+[06:33:31] [Server thread/INFO]: Susan issued server command: /msg Craig or general
+[06:33:33] [User Authenticator #18/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:33:34] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:39806] logged in with entity id 158358 at ([world]300.0, 69.0, 300.0)
+[06:33:36] [Server thread/INFO]: Susan issued server command: /msg Craig but fast
+[06:33:36] [Server thread/INFO]: Craig issued server command: /tell Susan are you here?
+[06:33:38] [Craft Scheduler Thread - 74/INFO]: [AuthMe] The user EnderGoat2 has 25 accounts:
+[06:33:38] [Craft Scheduler Thread - 74/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:33:38] [Craft Scheduler Thread - 74/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:33:40] [Async Chat Thread - #7/INFO]: <bobsta00> josh
+[06:33:52] [Server thread/INFO]: Craig issued server command: /tell susan i see u
+[06:33:52] [Async Chat Thread - #7/INFO]: <EnderGoat2> how did W4T3R how did oyu get iron in the nether
+[06:33:57] [Server thread/INFO]: W4T3R lost connection: Disconnected
+[06:33:57] [Server thread/INFO]: W4T3R left the game
+[06:33:59] [User Authenticator #18/INFO]: UUID of player W4T3R is 9da170f3-41b9-3c76-996c-002dce0c9f56
+[06:33:59] [Server thread/INFO]: W4T3R[/0:0:0:0:0:0:0:1%0:49836] logged in with entity id 160587 at ([world]300.0, 69.0, 300.0)
+[06:34:07] [Server thread/INFO]: Craig issued server command: /tell susan idk how to use it tho
+[06:34:08] [Craft Scheduler Thread - 77/INFO]: [AuthMe] The user W4T3R has 25 accounts:
+[06:34:08] [Craft Scheduler Thread - 77/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:34:08] [Craft Scheduler Thread - 77/INFO]: [AuthMe] W4T3R logged in 0:0:0:0:0:0:0:1%0
+[06:34:14] [Async Chat Thread - #7/INFO]: <bobsta00> is ethan unbanned
+[06:34:15] [Async Chat Thread - #7/INFO]: <EnderGoat2> is subspace bubble in this version
+[06:34:26] [Async Chat Thread - #7/INFO]: <EnderGoat2> no
+[06:34:32] [Async Chat Thread - #7/INFO]: <EnderGoat2> its 1.16 isnt it
+[06:34:50] [Async Chat Thread - #7/INFO]: <Craig> 1.12
+[06:34:56] [Async Chat Thread - #7/INFO]: <EnderGoat2> yes
+[06:35:07] [Async Chat Thread - #7/INFO]: <EnderGoat2> but subspace bubble was added in 1.16
+[06:35:12] [Async Chat Thread - #7/INFO]: <bobsta00> what is that
+[06:35:18] [Async Chat Thread - #7/INFO]: <Craig> wow 5 fps
+[06:35:20] [Server thread/INFO]: Susan issued server command: /msg Craig u have bucket?
+[06:35:30] [Async Chat Thread - #7/INFO]: <EnderGoat2> nether travel 1000 blocks
+[06:35:33] [Server thread/INFO]: Craig lost connection: Disconnected
+[06:35:33] [Server thread/INFO]: Craig left the game
+[06:35:39] [Server thread/INFO]: W4T3R lost connection: Disconnected
+[06:35:39] [Server thread/INFO]: W4T3R left the game
+[06:35:39] [User Authenticator #19/INFO]: UUID of player Craig is 5468e7c3-022b-3fe9-82ad-d61ec35b6237
+[06:35:39] [Server thread/INFO]: Craig[/0:0:0:0:0:0:0:1%0:39764] logged in with entity id 169214 at ([world]300.0, 69.0, 300.0)
+[06:35:39] [Server thread/WARN]: balls2 moved too quickly! -8.148954176190728,2.249187078744683,10.502777700702381
+[06:35:43] [Server thread/WARN]: balls2 was kicked for floating too long!
+[06:35:43] [Server thread/INFO]: balls2 lost connection: Flying is not enabled on this server
+[06:35:43] [Server thread/INFO]: balls2 left the game
+[06:35:43] [Server thread/WARN]: handleDisconnection() called twice
+[06:35:44] [Craft Scheduler Thread - 81/INFO]: [AuthMe] The user Craig has 25 accounts:
+[06:35:44] [Craft Scheduler Thread - 81/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, w4t3r.
+[06:35:44] [Craft Scheduler Thread - 81/INFO]: [AuthMe] Craig logged in 0:0:0:0:0:0:0:1%0
+[06:35:45] [User Authenticator #19/INFO]: UUID of player balls2 is d6f91123-1003-3904-a0e3-340245928d2b
+[06:35:46] [Server thread/INFO]: balls2[/0:0:0:0:0:0:0:1%0:39770] logged in with entity id 169726 at ([world]300.0, 69.0, 300.0)
+[06:35:52] [Craft Scheduler Thread - 81/INFO]: [AuthMe] The user balls2 has 25 accounts:
+[06:35:52] [Craft Scheduler Thread - 81/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, w4t3r.
+[06:35:52] [Craft Scheduler Thread - 81/INFO]: [AuthMe] balls2 logged in 0:0:0:0:0:0:0:1%0
+[06:36:03] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[06:36:03] [Server thread/INFO]: EnderGoat2 left the game
+[06:36:10] [Server thread/INFO]: Susan issued server command: /msg Craig here is the plan. the collection system is underwater
+[06:36:27] [Server thread/INFO]: Craig issued server command: /tell simon i have doors
+[06:36:27] [Server thread/INFO]: [Craig: Player 'simon' cannot be found]
+[06:36:32] [Server thread/INFO]: Susan issued server command: /msg Craig if you hold right click and look at a block holding a bucket you can breathe
+[06:36:39] [User Authenticator #19/INFO]: UUID of player W4T3R is 9da170f3-41b9-3c76-996c-002dce0c9f56
+[06:36:39] [Server thread/INFO]: W4T3R[/0:0:0:0:0:0:0:1%0:56528] logged in with entity id 174288 at ([world]300.0, 69.0, 300.0)
+[06:36:42] [Server thread/INFO]: Craig issued server command: /tell susan i have doors
+[06:36:43] [Server thread/INFO]: Susan issued server command: /msg Craig we go down there and make bubble
+[06:36:45] [Craft Scheduler Thread - 83/INFO]: [AuthMe] The user W4T3R has 25 accounts:
+[06:36:45] [Craft Scheduler Thread - 83/INFO]: [AuthMe] endergoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:36:45] [Craft Scheduler Thread - 83/INFO]: [AuthMe] W4T3R logged in 0:0:0:0:0:0:0:1%0
+[06:36:50] [Server thread/INFO]: W4T3R was shot by Skeleton
+[06:36:55] [Async Chat Thread - #8/INFO]: <bobsta00> L
+[06:37:03] [Server thread/INFO]: Craig issued server command: /tell susan k ill try
+[06:37:18] [Async Chat Thread - #8/INFO]: <W4T3R> stfu booby
+[06:37:22] [Async Chat Thread - #8/INFO]: <bobsta00> woah
+[06:37:26] [Async Chat Thread - #8/INFO]: <bobsta00> no bad languini
+[06:37:42] [Async Chat Thread - #8/INFO]: <W4T3R> tje ether
+[06:37:49] [Server thread/INFO]: Craig issued server command: /tell susan yep it works
+[06:37:54] [Async Chat Thread - #8/INFO]: <bobsta00> HAWK TUAH CALL ME A GOOD BOY
+[06:37:59] [Async Chat Thread - #8/INFO]: <W4T3R> good boy?
+[06:38:03] [Server thread/INFO]: Susan issued server command: /msg Craig door on bottom
+[06:38:07] [Async Chat Thread - #8/INFO]: <bobsta00> good boy
+[06:38:21] [Server thread/INFO]: Susan issued server command: /msg Craig soon please
+[06:38:22] [Server thread/INFO]: Craig issued server command: /tell Susan hang on i needa get a charger then ill come underwater
+[06:38:23] [Async Chat Thread - #8/INFO]: <W4T3R> good boy
+[06:38:29] [Async Chat Thread - #8/INFO]: <Susan> ok
+[06:39:16] [Server thread/INFO]: W4T3R has made the advancement [Monster Hunter]
+[06:40:14] [Server thread/INFO]: Craig issued server command: /tell susan its gonna be a while
+[06:40:23] [Server thread/INFO]: Craig issued server command: /tell Susan og ur up here
+[06:40:35] [Server thread/INFO]: Susan issued server command: /msg Craig ok. there is a torch and some doors down there. go to them when ready
+[06:40:49] [Async Chat Thread - #9/INFO]: <Craig> my charger isn't chargin my chromebookkkkk
+[06:40:56] [Async Chat Thread - #9/INFO]: <Susan> oof
+[06:41:08] [Async Chat Thread - #9/INFO]: <balls2> who else is Craiging it?
+[06:41:14] [Async Chat Thread - #9/INFO]: <DeathReaperXDlol> julian
+[06:41:47] [Async Chat Thread - #9/INFO]: <Craig> i think it thinks my charger is a screen
+[06:41:53] [Async Chat Thread - #9/INFO]: <bobsta00> huh
+[06:42:34] [Server thread/INFO]: Craig issued server command: /tell susan i made it down without bucket
+[06:42:48] [Server thread/INFO]: Susan issued server command: /msg Craig nothing
+[06:43:02] [Server thread/INFO]: Craig issued server command: /tell Susan dang
+[06:43:10] [Server thread/INFO]: Craig issued server command: /tell susan can we use the farm instead
+[06:43:29] [User Authenticator #20/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[06:43:29] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:42426] logged in with entity id 208985 at ([world]300.0, 69.0, 300.0)
+[06:43:30] [Server thread/INFO]: Susan issued server command: /msg Craig no. you need to go up high and afk
+[06:43:39] [Server thread/INFO]: TabsOCE lost connection: Disconnected
+[06:43:39] [Server thread/INFO]: TabsOCE left the game
+[06:43:44] [User Authenticator #20/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[06:43:44] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:36790] logged in with entity id 210301 at ([world]300.0, 69.0, 300.0)
+[06:43:49] [Craft Scheduler Thread - 89/INFO]: [AuthMe] The user TabsOCE has 25 accounts:
+[06:43:49] [Craft Scheduler Thread - 89/INFO]: [AuthMe] endergoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:43:49] [Craft Scheduler Thread - 89/INFO]: [AuthMe] TabsOCE logged in 0:0:0:0:0:0:0:1%0
+[06:44:37] [User Authenticator #20/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:44:37] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:42834] logged in with entity id 214838 at ([world]300.0, 69.0, 300.0)
+[06:44:39] [Server thread/INFO]: Craig issued server command: /tell susan i found a lava pool in the caves beneath the farm
+[06:44:42] [Server thread/INFO]: Susan issued server command: /msg Craig where r u? lets go to the base
+[06:44:43] [Craft Scheduler Thread - 91/INFO]: [AuthMe] The user EnderGoat2 has 25 accounts:
+[06:44:43] [Craft Scheduler Thread - 91/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:44:43] [Craft Scheduler Thread - 91/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:44:51] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[06:44:51] [Server thread/INFO]: EnderGoat2 left the game
+[06:45:07] [Server thread/INFO]: Craig issued server command: /tell susan theres actually a couple
+[06:45:18] [Server thread/INFO]: Susan issued server command: /msg Craig yeah. I'm at one too
+[06:45:24] [Server thread/INFO]: Craig issued server command: /tell susan what base
+[06:45:29] [Server thread/INFO]: W4T3R lost connection: Disconnected
+[06:45:29] [Server thread/INFO]: W4T3R left the game
+[06:45:40] [User Authenticator #21/INFO]: UUID of player W4T3R is 9da170f3-41b9-3c76-996c-002dce0c9f56
+[06:45:40] [Server thread/INFO]: W4T3R[/0:0:0:0:0:0:0:1%0:51428] logged in with entity id 220674 at ([world]300.0, 69.0, 300.0)
+[06:45:48] [Craft Scheduler Thread - 95/INFO]: [AuthMe] The user W4T3R has 25 accounts:
+[06:45:48] [Craft Scheduler Thread - 95/INFO]: [AuthMe] endergoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, Craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:45:48] [Craft Scheduler Thread - 95/INFO]: [AuthMe] W4T3R logged in 0:0:0:0:0:0:0:1%0
+[06:45:48] [Server thread/INFO]: Susan issued server command: /msg Craig lets make on ethen
+[06:46:00] [Server thread/INFO]: Craig issued server command: /tell susan i gtg now sorry
+[06:46:03] [Server thread/INFO]: Susan issued server command: /msg Craig DIAMONDS
+[06:46:15] [Server thread/INFO]: Susan has made the advancement [Diamonds!]
+[06:46:23] [Server thread/INFO]: Craig issued server command: /tell susan byeee
+[06:46:25] [Server thread/INFO]: Susan issued server command: /msg Craig gtg short or gtg long?
+[06:46:25] [Server thread/INFO]: Craig lost connection: Disconnected
+[06:46:25] [Server thread/INFO]: Craig left the game
+[06:46:27] [User Authenticator #21/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:46:27] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:51416] logged in with entity id 223365 at ([world]300.0, 69.0, 300.0)
+[06:46:31] [Craft Scheduler Thread - 98/INFO]: [AuthMe] The user EnderGoat2 has 25 accounts:
+[06:46:31] [Craft Scheduler Thread - 98/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:46:31] [Craft Scheduler Thread - 98/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:46:50] [Server thread/INFO]: EnderGoat2 issued server command: /w TabsOCE can i join your team
+[06:47:05] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 wha
+[06:47:08] [Server thread/INFO]: EnderGoat2 issued server command: /w TabsOCE can i join your team
+[06:47:16] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 u wanna team???
+[06:47:22] [Server thread/INFO]: EnderGoat2 issued server command: /w TabsOCE yes
+[06:47:34] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 why all of a sudden?
+[06:47:54] [Server thread/INFO]: EnderGoat2 issued server command: /w TabsOCE jan wasn't helping me with the mob farm
+[06:48:02] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 yea ofc ig
+[06:48:11] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 im the only one
+[06:48:16] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> bruh
+[06:48:21] [Server thread/INFO]: EnderGoat2 issued server command: /w TabsOCE ????
+[06:48:30] [Server thread/INFO]: EnderGoat2 issued server command: /w TabsOCE your brother got loot from someone
+[06:48:30] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 i dont got a team it just me
+[06:48:31] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> i finally get sharp 3 book
+[06:48:36] [Async Chat Thread - #10/INFO]: <bobsta00> shut up henry
+[06:48:47] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> bruh ive been tryna get a sharp book for fucking multiple hours
+[06:48:55] [Async Chat Thread - #10/INFO]: <EnderGoat2> lol
+[06:48:58] [Async Chat Thread - #10/INFO]: <EnderGoat2> i got two in a row
+[06:49:00] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 u got a base
+[06:49:03] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> mf
+[06:49:10] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> at least sharp 5 axe now yayyy
+[06:49:18] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 terry didnt get loot from anybody wat u on about
+[06:49:23] [Server thread/INFO]: EnderGoat2 issued server command: /w TabsOCE your brother went into the nether then got suit up without leaving
+[06:49:59] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> josh
+[06:50:00] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> i will
+[06:50:02] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> personall
+[06:50:05] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> fucking kill you
+[06:50:05] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 he dont have anything???
+[06:50:08] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> U BLIND LITTLE SHIT
+[06:50:09] [Async Chat Thread - #10/INFO]: <bobsta00> cold
+[06:50:14] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> THAT WAS FUCKING SIMON
+[06:50:18] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> NOT TERRY
+[06:50:20] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> HOLY SHIT
+[06:50:24] [Async Chat Thread - #10/INFO]: <bobsta00> huh
+[06:50:25] [Async Chat Thread - #10/INFO]: <Susan> what???
+[06:50:28] [Async Chat Thread - #10/INFO]: <EnderGoat2> ???
+[06:50:30] [Async Chat Thread - #10/INFO]: <Susan> huh???
+[06:50:35] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> WILL I HAVE TO TAKE A SS OF THIS SHIT AND FUCKING THROW IT AT YOUR GOD DAMN FACE
+[06:50:42] [Async Chat Thread - #10/INFO]: <EnderGoat2> who
+[06:50:47] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> you said
+[06:50:48] [Async Chat Thread - #10/INFO]: <Susan> who do you think I am?
+[06:50:50] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> terry went into the nether
+[06:50:53] [Async Chat Thread - #10/INFO]: <EnderGoat2> wait\
+[06:50:54] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> and then got suited up
+[06:50:55] [Async Chat Thread - #10/INFO]: <EnderGoat2> OH
+[06:50:56] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> correct?
+[06:50:59] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> IT WAS FUCKING SIMON
+[06:51:02] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> U FUCKING RETARD
+[06:51:03] [Async Chat Thread - #10/INFO]: <Susan> no
+[06:51:03] [Async Chat Thread - #10/INFO]: <EnderGoat2> simon got suit up?
+[06:51:04] [Async Chat Thread - #10/INFO]: <EnderGoat2> lol
+[06:51:04] [Async Chat Thread - #10/INFO]: <balls2> what
+[06:51:05] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> YES
+[06:51:10] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> OH MY DAYS
+[06:51:14] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> U BLIND DUMBASS
+[06:51:15] [Async Chat Thread - #10/INFO]: <Susan> I have suit up not we need to go deeper
+[06:51:17] [Async Chat Thread - #10/INFO]: <bobsta00> whats spawn guys
+[06:51:22] [Server thread/INFO]: Susan has made the advancement [Hot Stuff]
+[06:51:27] [Async Chat Thread - #10/INFO]: <Susan> and hot stuff
+[06:51:29] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 do u have a base???
+[06:51:29] [Async Chat Thread - #10/INFO]: <EnderGoat2> 300 300?
+[06:51:32] [Async Chat Thread - #10/INFO]: <bobsta00> mk
+[06:51:36] [Async Chat Thread - #10/INFO]: <bobsta00> good boy
+[06:51:52] [Server thread/INFO]: balls2 issued server command: /msg Susan One fish two fish red fish blue fish
+[06:52:02] [Async Chat Thread - #10/INFO]: <Susan> OH NO WHO IS BALLS2
+[06:52:07] [Async Chat Thread - #10/INFO]: <EnderGoat2> austin
+[06:52:08] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 josh do u even have a base?
+[06:52:09] [Server thread/INFO]: balls2 issued server command: /msg Susan I think the green fish is the key to making green eggs and ham
+[06:52:17] [Async Chat Thread - #10/INFO]: <balls2> :)
+[06:52:21] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> austin
+[06:52:29] [Server thread/INFO]: EnderGoat2 issued server command: /w TabsOCE never mind
+[06:52:34] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> wheres yo lag machine at
+[06:52:39] [Async Chat Thread - #10/INFO]: <balls2> lmao
+[06:52:41] [Async Chat Thread - #10/INFO]: <bobsta00> ima make one
+[06:52:42] [Server thread/INFO]: Susan issued server command: /msg balls2 hello. unfortunately you take damage from the burnt cactus if you eat green
+[06:52:43] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[06:52:43] [Server thread/INFO]: EnderGoat2 left the game
+[06:52:43] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 what
+[06:52:43] [Server thread/INFO]: [TabsOCE: Player 'EnderGoat2' cannot be found]
+[06:52:44] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> PEAK
+[06:52:53] [User Authenticator #22/INFO]: UUID of player CowWithOp is 9bb52346-f1a8-3a9e-9ca9-33e1549b9a07
+[06:52:53] [Server thread/INFO]: CowWithOp[/0:0:0:0:0:0:0:1%0:47626] logged in with entity id 255917 at ([world]300.0, 69.0, 300.0)
+[06:52:57] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> w
+[06:52:57] [Server thread/WARN]: CowWithOp moved too quickly! 0.0,-10.811596629254794,0.0
+[06:52:57] [Craft Scheduler Thread - 103/INFO]: [AuthMe] The user CowWithOp has 25 accounts:
+[06:52:57] [Craft Scheduler Thread - 103/INFO]: [AuthMe] endergoat2, CowWithOp, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:52:57] [Craft Scheduler Thread - 103/INFO]: [AuthMe] CowWithOp logged in 0:0:0:0:0:0:0:1%0
+[06:52:58] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> lol
+[06:53:02] [Server thread/INFO]: balls2 issued server command: /msg Susan thats crazy.
+[06:53:06] [Server thread/INFO]: TabsOCE issued server command: /msg CowWithOp what
+[06:53:11] [Async Chat Thread - #10/INFO]: <CowWithOp> anyone know how to make 1 player sleeping
+[06:53:16] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> yes
+[06:53:18] [Server thread/INFO]: TabsOCE issued server command: /msg CowWithOp what where u talkig aboht b4
+[06:53:18] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> DONT BE STUPID
+[06:53:28] [Async Chat Thread - #10/INFO]: <Susan> ./gamerule playerSleepingPercentage 1
+[06:53:29] [Server thread/INFO]: CowWithOp issued server command: /tp 300 100 300
+[06:53:29] [Server thread/INFO]: [CowWithOp: Teleported CowWithOp to 300.5, 100.0, 300.5]
+[06:53:29] [Server thread/INFO]: TabsOCE issued server command: /gamerule playerssleeppercentage 1 aint it?
+[06:53:36] [Async Chat Thread - #10/INFO]: <TabsOCE> aint it /gamerule playerssleeppercentage 1 aint it?
+[06:53:37] [Async Chat Thread - #10/INFO]: <balls2> good boy
+[06:53:41] [Server thread/INFO]: CowWithOp issued server command: /gamerule playerSleepingPercentage 1
+[06:53:41] [Server thread/INFO]: [CowWithOp: Game rule playerSleepingPercentage has been updated to 1]
+[06:53:48] [Server thread/INFO]: balls2 issued server command: /msg Susan your such a good boy
+[06:53:49] [Server thread/INFO]: CowWithOp issued server command: /give @s bed
+[06:53:49] [Server thread/INFO]: [CowWithOp: Given [White Bed] * 1 to CowWithOp]
+[06:53:54] [Server thread/INFO]: CowWithOp issued server command: /gamemode c
+[06:53:54] [Server thread/INFO]: [CowWithOp: Set own game mode to Creative Mode]
+[06:54:07] [Async Chat Thread - #10/INFO]: <CowWithOp> bruh
+[06:54:10] [Async Chat Thread - #10/INFO]: <CowWithOp> aint working
+[06:54:18] [Async Chat Thread - #10/INFO]: <TabsOCE> duh
+[06:54:18] [Server thread/INFO]: CowWithOp issued server command: /gamemode s
+[06:54:18] [Server thread/INFO]: [CowWithOp: Set own game mode to Survival Mode]
+[06:54:21] [Server thread/INFO]: CowWithOp issued server command: /gamemode sp
+[06:54:21] [Server thread/INFO]: [CowWithOp: Set own game mode to Spectator Mode]
+[06:54:27] [Server thread/INFO]: CowWithOp issued server command: /tp balls2
+[06:54:27] [Server thread/INFO]: [CowWithOp: Teleported CowWithOp to balls2]
+[06:54:29] [Server thread/INFO]: TabsOCE has made the advancement [Sweet dreams]
+[06:54:40] [Server thread/INFO]: CowWithOp issued server command: /tp balls2
+[06:54:40] [Server thread/INFO]: [CowWithOp: Teleported CowWithOp to balls2]
+[06:54:50] [Server thread/INFO]: CowWithOp issued server command: /tp bobsta00
+[06:54:50] [Server thread/INFO]: [CowWithOp: Teleported CowWithOp to bobsta00]
+[06:54:50] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> i am
+[06:54:52] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> fully set up
+[06:54:52] [Server thread/INFO]: TabsOCE issued server command: /msg CowWithOp bru what were u talking about b4?
+[06:54:53] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> for
+[06:54:54] [Server thread/INFO]: bobsta00 lost connection: Disconnected
+[06:54:54] [Server thread/INFO]: bobsta00 left the game
+[06:54:55] [Async Chat Thread - #10/INFO]: <DeathReaperXDlol> DA NETHER
+[06:55:01] [Server thread/INFO]: CowWithOp lost connection: Disconnected
+[06:55:01] [Server thread/INFO]: CowWithOp left the game
+[06:55:12] [User Authenticator #23/INFO]: UUID of player EnderGoat2 is 37d56121-b331-36c5-ad3b-b403ac82ae7d
+[06:55:12] [Server thread/INFO]: EnderGoat2[/0:0:0:0:0:0:0:1%0:59390] logged in with entity id 267170 at ([world]300.0, 69.0, 300.0)
+[06:55:16] [Craft Scheduler Thread - 107/INFO]: [AuthMe] The user EnderGoat2 has 25 accounts:
+[06:55:16] [Craft Scheduler Thread - 107/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R.
+[06:55:16] [Craft Scheduler Thread - 107/INFO]: [AuthMe] EnderGoat2 logged in 0:0:0:0:0:0:0:1%0
+[06:55:23] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 josh what ru talking aboht bro
+[06:56:44] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 awnser me cunt
+[06:57:44] [Async Chat Thread - #11/INFO]: <Susan> DID SOMEBODY SAY
+[06:57:48] [Server thread/INFO]: Susan has made the advancement [We Need to Go Deeper]
+[06:57:50] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> menu log
+[06:57:54] [Async Chat Thread - #11/INFO]: <Susan> THE NETHER?
+[06:58:02] [Async Chat Thread - #11/INFO]: <balls2> chicken jockey
+[06:58:09] [Async Chat Thread - #11/INFO]: <EnderGoat2> ENDERPEARL
+[06:58:15] [Async Chat Thread - #11/INFO]: <balls2> flint and steel
+[06:58:15] [Async Chat Thread - #11/INFO]: <TabsOCE> JOSH
+[06:58:18] [Async Chat Thread - #11/INFO]: <TabsOCE> ANEWSER ME
+[06:58:29] [Async Chat Thread - #11/INFO]: <EnderGoat2> I... AM STEVE
+[06:58:32] [Server thread/INFO]: balls2 lost connection: Disconnected
+[06:58:32] [Server thread/INFO]: balls2 left the game
+[06:58:36] [Async Chat Thread - #11/INFO]: <TabsOCE> u like little boys
+[06:58:46] [Async Chat Thread - #11/INFO]: <EnderGoat2> ...
+[06:59:10] [Async Chat Thread - #11/INFO]: <Susan> OH NO THE NETHER PORTALS ARE STUPID AS
+[06:59:21] [Async Chat Thread - #11/INFO]: <EnderGoat2> ?
+[06:59:31] [Async Chat Thread - #11/INFO]: <Susan> my portal goes to spawn
+[06:59:41] [Async Chat Thread - #11/INFO]: <Susan> no way back
+[06:59:44] [Async Chat Thread - #11/INFO]: <EnderGoat2> check again
+[06:59:48] [Async Chat Thread - #11/INFO]: <Susan> I did
+[06:59:52] [Async Chat Thread - #11/INFO]: <EnderGoat2> go back through
+[06:59:54] [Async Chat Thread - #11/INFO]: <W4T3R> sheep
+[06:59:56] [Async Chat Thread - #11/INFO]: <Susan> I did
+[07:00:03] [Async Chat Thread - #11/INFO]: <EnderGoat2> again
+[07:00:08] [Async Chat Thread - #11/INFO]: <W4T3R> simon
+[07:00:14] [Async Chat Thread - #11/INFO]: <Susan> yeah?
+[07:00:19] [Async Chat Thread - #11/INFO]: <W4T3R> nothing
+[07:00:26] [Async Chat Thread - #11/INFO]: <EnderGoat2> hi
+[07:00:32] [Async Chat Thread - #11/INFO]: <Susan> hello
+[07:00:32] [Async Chat Thread - #11/INFO]: <EnderGoat2> jk
+[07:00:44] [Async Chat Thread - #11/INFO]: <Susan> wow I thought I was geared
+[07:00:50] [Async Chat Thread - #11/INFO]: <Susan> I have literally nothing
+[07:00:51] [Async Chat Thread - #11/INFO]: <EnderGoat2> lol
+[07:00:55] [Async Chat Thread - #11/INFO]: <Susan> *here
+[07:00:55] [Server thread/INFO]: Susan burned to death
+[07:00:59] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> LOL
+[07:01:01] [Async Chat Thread - #11/INFO]: <EnderGoat2> mb
+[07:01:07] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> i am the only geared 1 fr
+[07:01:10] [Async Chat Thread - #11/INFO]: <EnderGoat2> nah
+[07:01:12] [Async Chat Thread - #11/INFO]: <Susan> I left all my stuff at base
+[07:01:17] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> yuh uh
+[07:01:18] [Async Chat Thread - #11/INFO]: <EnderGoat2> you ant even got pots
+[07:01:24] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> at least i got mending
+[07:01:31] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> and maxed out everything da fuc u got
+[07:01:33] [Async Chat Thread - #11/INFO]: <EnderGoat2> true
+[07:01:35] [Async Chat Thread - #11/INFO]: <W4T3R> mintes\
+[07:01:44] [Async Chat Thread - #11/INFO]: <EnderGoat2> um
+[07:01:51] [Async Chat Thread - #11/INFO]: <EnderGoat2> what about your base
+[07:01:56] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> its peak
+[07:01:56] [Async Chat Thread - #11/INFO]: <Susan> do you have a bed? I don't have enough wool
+[07:02:02] [Async Chat Thread - #11/INFO]: <W4T3R> can i team w/ sum1?
+[07:02:04] [Async Chat Thread - #11/INFO]: <EnderGoat2> follow
+[07:02:34] [Async Chat Thread - #11/INFO]: <Susan> thanks
+[07:02:41] [Async Chat Thread - #11/INFO]: <Susan> ok
+[07:03:08] [Async Chat Thread - #11/INFO]: <Susan> I guess I just won't go to the nether and hope to come back
+[07:03:14] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> lol
+[07:03:20] [Async Chat Thread - #11/INFO]: <EnderGoat2> it can be useful\
+[07:03:40] [Async Chat Thread - #11/INFO]: <EnderGoat2> my base is like 1k away but i can get to spawn ez
+[07:03:47] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> and everyone can raid ur base
+[07:03:51] [Async Chat Thread - #11/INFO]: <Susan> all portals do that?
+[07:03:52] [Async Chat Thread - #11/INFO]: <EnderGoat2> nope
+[07:04:00] [Async Chat Thread - #11/INFO]: <EnderGoat2> just close ones
+[07:04:01] [Server thread/INFO]: TabsOCE has made the advancement [Hot Stuff]
+[07:04:06] [Async Chat Thread - #11/INFO]: <Susan> ok, good
+[07:04:31] [Async Chat Thread - #11/INFO]: <EnderGoat2> is mihir's spawner still there
+[07:04:36] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> idk?
+[07:04:40] [Async Chat Thread - #11/INFO]: <EnderGoat2> il check
+[07:04:42] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> ill prob go there and break it
+[07:04:47] [Async Chat Thread - #11/INFO]: <EnderGoat2> bet
+[07:04:48] [User Authenticator #24/INFO]: UUID of player Erebus is 237d91fc-4257-3fca-bd4b-8180818c9ee7
+[07:04:49] [Server thread/INFO]: Erebus[/0:0:0:0:0:0:0:1%0:41716] logged in with entity id 299604 at ([world]300.0, 69.0, 300.0)
+[07:04:52] [Async Chat Thread - #11/INFO]: <EnderGoat2> free mending
+[07:04:57] [Craft Scheduler Thread - 112/INFO]: [AuthMe] The user Erebus has 25 accounts:
+[07:04:57] [Craft Scheduler Thread - 112/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, Erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R.
+[07:04:57] [Craft Scheduler Thread - 112/INFO]: [AuthMe] Erebus logged in 0:0:0:0:0:0:0:1%0
+[07:04:58] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> u aint dropping me
+[07:04:59] [Async Chat Thread - #11/INFO]: <Erebus> wdym
+[07:05:04] [Async Chat Thread - #11/INFO]: <EnderGoat2> i got pots
+[07:05:07] [Async Chat Thread - #11/INFO]: <EnderGoat2> ez
+[07:05:11] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> and?
+[07:05:24] [Async Chat Thread - #11/INFO]: <Erebus> my stuff henry?
+[07:05:27] [Async Chat Thread - #11/INFO]: <EnderGoat2> your armors not much better
+[07:05:30] [Async Chat Thread - #11/INFO]: <Erebus> WHO TF IS SUSAN
+[07:05:34] [Async Chat Thread - #11/INFO]: <Susan> SIMON
+[07:05:39] [User Authenticator #24/INFO]: UUID of player balls2 is d6f91123-1003-3904-a0e3-340245928d2b
+[07:05:40] [Server thread/INFO]: balls2[/0:0:0:0:0:0:0:1%0:55584] logged in with entity id 300029 at ([world]300.0, 69.0, 300.0)
+[07:05:45] [Async Chat Thread - #11/INFO]: <Erebus> oh alr
+[07:05:50] [Craft Scheduler Thread - 114/INFO]: [AuthMe] The user balls2 has 25 accounts:
+[07:05:50] [Craft Scheduler Thread - 114/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, Erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R.
+[07:05:50] [Craft Scheduler Thread - 114/INFO]: [AuthMe] balls2 logged in 0:0:0:0:0:0:0:1%0
+[07:05:51] [Async Chat Thread - #11/INFO]: <Erebus> i have no idea who u r
+[07:05:54] [Server thread/INFO]: Susan has made the advancement [A Seedy Place]
+[07:06:00] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> mihir
+[07:06:06] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> im close to maxxing out my stupid axe
+[07:06:24] [Async Chat Thread - #11/INFO]: <Erebus> why did u invite ur brother daniel?
+[07:06:31] [Async Chat Thread - #11/INFO]: <TabsOCE> cuz
+[07:06:42] [Async Chat Thread - #11/INFO]: <Erebus> bru
+[07:06:48] [Async Chat Thread - #11/INFO]: <Erebus> imma invite my friends lol
+[07:06:50] [Async Chat Thread - #11/INFO]: <Erebus> kidding
+[07:06:51] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> no
+[07:07:18] [Async Chat Thread - #11/INFO]: <Erebus> get me my stuff henry
+[07:07:21] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> later
+[07:07:21] [Async Chat Thread - #11/INFO]: <Erebus> hurry
+[07:07:31] [Async Chat Thread - #11/INFO]: <Erebus> no
+[07:07:33] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> yes
+[07:07:35] [Async Chat Thread - #11/INFO]: <Erebus> ur done with ur stuff
+[07:07:37] [Async Chat Thread - #11/INFO]: <DeathReaperXDlol> im going to the nether
+[07:07:40] [Async Chat Thread - #11/INFO]: <Erebus> u said u would do mine
+[07:09:29] [Server thread/INFO]: Susan tried to swim in lava
+[07:09:31] [Async Chat Thread - #12/INFO]: <balls2> L
+[07:09:46] [Async Chat Thread - #12/INFO]: <Erebus> thats the reason i did all the mining
+[07:09:47] [Async Chat Thread - #12/INFO]: <Susan> OMG IT DOESN'T SET SPAWN DURING DAY
+[07:09:55] [Async Chat Thread - #12/INFO]: <Erebus> ye ik
+[07:09:58] [Async Chat Thread - #12/INFO]: <Erebus> its gay
+[07:10:00] [Async Chat Thread - #12/INFO]: <Erebus> but still
+[07:10:14] [Async Chat Thread - #12/INFO]: <Susan> i was like I'll just hunger reset and now I'm at spawn again
+[07:10:18] [Async Chat Thread - #12/INFO]: <Erebus> lol
+[07:10:24] [Async Chat Thread - #12/INFO]: <Erebus> its dumb
+[07:10:30] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> 1
+[07:10:33] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> imma go to the nether
+[07:10:37] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> once i max this stupid axe
+[07:10:37] [Server thread/INFO]: TabsOCE has made the advancement [We Need to Go Deeper]
+[07:11:06] [Server thread/INFO]: TabsOCE lost connection: Disconnected
+[07:11:06] [Server thread/INFO]: TabsOCE left the game
+[07:11:12] [Async Chat Thread - #12/INFO]: <EnderGoat2> crazy
+[07:11:20] [Async Chat Thread - #12/INFO]: <EnderGoat2> combat log
+[07:11:29] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> wait
+[07:11:35] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> how did u know i was ther???
+[07:11:40] [Async Chat Thread - #12/INFO]: <EnderGoat2> ?
+[07:11:41] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> that was daniel btw
+[07:11:41] [Async Chat Thread - #12/INFO]: <EnderGoat2> who
+[07:11:44] [Async Chat Thread - #12/INFO]: <EnderGoat2> ik
+[07:11:46] [Server thread/WARN]: Erebus was kicked due to keepalive timeout!
+[07:11:46] [Server thread/INFO]: Erebus lost connection: Timed out
+[07:11:46] [Server thread/INFO]: Erebus left the game
+[07:11:46] [Server thread/WARN]: handleDisconnection() called twice
+[07:11:50] [Async Chat Thread - #12/INFO]: <EnderGoat2> i saw him exit the portal
+[07:11:53] [Async Chat Thread - #12/INFO]: <EnderGoat2> broke it
+[07:12:04] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> he said how would you know where the portal is
+[07:12:15] [Async Chat Thread - #12/INFO]: <EnderGoat2> i was heading to mahirs base
+[07:12:16] [User Authenticator #25/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[07:12:16] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:45450] logged in with entity id 321675 at ([world]300.0, 69.0, 300.0)
+[07:12:26] [Craft Scheduler Thread - 120/INFO]: [AuthMe] The user TabsOCE has 25 accounts:
+[07:12:26] [Craft Scheduler Thread - 120/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R.
+[07:12:26] [Craft Scheduler Thread - 120/INFO]: [AuthMe] TabsOCE logged in 0:0:0:0:0:0:0:1%0
+[07:12:28] [Async Chat Thread - #12/INFO]: <EnderGoat2> it conected
+[07:12:31] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> he said its technically impossible and the chances
+[07:12:36] [Server thread/INFO]: TabsOCE lost connection: Disconnected
+[07:12:36] [Server thread/INFO]: TabsOCE left the game
+[07:12:46] [User Authenticator #25/INFO]: UUID of player Erebus is 237d91fc-4257-3fca-bd4b-8180818c9ee7
+[07:12:46] [Server thread/INFO]: Erebus[/0:0:0:0:0:0:0:1%0:41204] logged in with entity id 324193 at ([world]300.0, 69.0, 300.0)
+[07:12:51] [Craft Scheduler Thread - 123/INFO]: [AuthMe] The user Erebus has 25 accounts:
+[07:12:51] [Craft Scheduler Thread - 123/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, Erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R.
+[07:12:51] [Craft Scheduler Thread - 123/INFO]: [AuthMe] Erebus logged in 0:0:0:0:0:0:0:1%0
+[07:12:56] [Async Chat Thread - #12/INFO]: <Erebus> can u do my stuff?
+[07:12:58] [Async Chat Thread - #12/INFO]: <Erebus> i need it
+[07:13:01] [Async Chat Thread - #12/INFO]: <Erebus> i found a base
+[07:13:10] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> which base
+[07:13:11] [Async Chat Thread - #12/INFO]: <EnderGoat2> near spawn
+[07:13:13] [Async Chat Thread - #12/INFO]: <EnderGoat2> or far
+[07:13:16] [Async Chat Thread - #12/INFO]: <Erebus> well more of a base arean
+[07:13:25] [Server thread/INFO]: W4T3R has made the advancement [Acquire Hardware]
+[07:13:27] [Async Chat Thread - #12/INFO]: <Erebus> im not gonna say
+[07:13:31] [Async Chat Thread - #12/INFO]: <EnderGoat2> tell daniel i just want some diamonds
+[07:13:32] [Server thread/INFO]: W4T3R has made the advancement [Isn't It Iron Pick]
+[07:13:36] [Async Chat Thread - #12/INFO]: <Erebus> oh ye hello daniels brother
+[07:13:42] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> the chances of you running into a new lit portal is technically impossible-from daniel and he says he has no diamonds
+[07:13:44] [Async Chat Thread - #12/INFO]: <W4T3R> hehllo
+[07:13:48] [Async Chat Thread - #12/INFO]: <EnderGoat2> NOT NEW LIT
+[07:13:54] [Async Chat Thread - #12/INFO]: <EnderGoat2> IT SINCED TO MIHIRS
+[07:14:00] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> he just made da portal
+[07:14:05] [Async Chat Thread - #12/INFO]: <EnderGoat2> yup
+[07:14:07] [Async Chat Thread - #12/INFO]: <Erebus> what
+[07:14:16] [Async Chat Thread - #12/INFO]: <EnderGoat2> but he was too close to mahirs old base
+[07:14:28] [User Authenticator #26/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[07:14:28] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:45068] logged in with entity id 332814 at ([world]300.0, 69.0, 300.0)
+[07:14:30] [Craft Scheduler Thread - 125/INFO]: [AuthMe] The user TabsOCE has 25 accounts:
+[07:14:30] [Craft Scheduler Thread - 125/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, Erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R.
+[07:14:30] [Craft Scheduler Thread - 125/INFO]: [AuthMe] TabsOCE logged in 0:0:0:0:0:0:0:1%0
+[07:14:31] [Server thread/INFO]: TabsOCE lost connection: Disconnected
+[07:14:31] [Server thread/INFO]: TabsOCE left the game
+[07:14:32] [Async Chat Thread - #12/INFO]: <Erebus> huh
+[07:14:33] [Async Chat Thread - #12/INFO]: <Erebus> nya
+[07:14:37] [Async Chat Thread - #12/INFO]: <Erebus> ichi ni san
+[07:14:38] [Async Chat Thread - #12/INFO]: <Erebus> nya
+[07:14:40] [Async Chat Thread - #12/INFO]: <Erebus> arigato
+[07:14:48] [Async Chat Thread - #12/INFO]: <balls2> poo
+[07:14:48] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> josh
+[07:14:51] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> u gonna kill him?
+[07:14:56] [Async Chat Thread - #12/INFO]: <EnderGoat2> tell him i wont kill him if he gives some stuff
+[07:15:10] [Async Chat Thread - #12/INFO]: <EnderGoat2> bit of diamond
+[07:15:10] [Server thread/INFO]: Susan has made the advancement [Sweet dreams]
+[07:15:16] [Async Chat Thread - #12/INFO]: <DeathReaperXDlol> he said he has no diamond
+[07:15:20] [Server thread/INFO]: Erebus lost connection: Timed out
+[07:15:20] [Server thread/INFO]: Erebus left the game
+[07:15:26] [Async Chat Thread - #12/INFO]: <EnderGoat2> he was holding a sword
+[07:15:29] [Async Chat Thread - #12/INFO]: <Susan> ok. was that enough to set my spawn or do I have to sleep a night?
+[07:15:32] [Server thread/INFO]: Added TabsALT to the whitelist
+[07:15:37] [User Authenticator #27/INFO]: UUID of player TabsALT is 236a8d6d-8c74-3ce9-a078-4eb735b92d53
+[07:15:37] [Server thread/INFO]: TabsALT[/0:0:0:0:0:0:0:1%0:42954] logged in with entity id 337227 at ([world]300.0, 69.0, 300.0)
+[07:15:41] [Async Chat Thread - #12/INFO]: <EnderGoat2> that should be enough
+[07:15:47] [Server thread/INFO]: Susan tried to swim in lava
+[07:15:48] [Async Chat Thread - #12/INFO]: <EnderGoat2> hi daniel
+[07:15:58] [Async Chat Thread - #12/INFO]: <Susan> great! it worked
+[07:16:04] [Server thread/INFO]: [AuthMe] TabsALT registered 0:0:0:0:0:0:0:1%0
+[07:16:04] [Craft Scheduler Thread - 130/INFO]: [AuthMe] The user TabsALT has 26 accounts:
+[07:16:04] [Craft Scheduler Thread - 130/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, tabsoce, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R, TabsALT.
+[07:16:04] [Craft Scheduler Thread - 130/INFO]: [AuthMe] TabsALT logged in 0:0:0:0:0:0:0:1%0
+[07:16:07] [Async Chat Thread - #12/INFO]: <TabsALT> JOSH
+[07:16:09] [Async Chat Thread - #12/INFO]: <EnderGoat2> yes
+[07:16:17] [Async Chat Thread - #12/INFO]: <TabsALT> how did u manage to find my NEW LIT PORTAL
+[07:16:26] [Async Chat Thread - #12/INFO]: <TabsALT> ru setting a trap...
+[07:16:30] [Async Chat Thread - #12/INFO]: <EnderGoat2> because you sinked to an old one
+[07:16:39] [Async Chat Thread - #12/INFO]: <EnderGoat2> i was going to the base on the other side
+[07:16:42] [Async Chat Thread - #12/INFO]: <EnderGoat2> when you apeared
+[07:16:50] [Async Chat Thread - #12/INFO]: <TabsALT> U were gonna kill me
+[07:16:54] [Async Chat Thread - #12/INFO]: <TabsALT> u scared the shit outta me
+[07:16:58] [Async Chat Thread - #12/INFO]: <TabsALT> and ur in full diamond
+[07:17:01] [Async Chat Thread - #12/INFO]: <TabsALT> like wtf
+[07:17:02] [Async Chat Thread - #12/INFO]: <EnderGoat2> i was going to threaten to kill you
+[07:17:06] [Async Chat Thread - #12/INFO]: <TabsALT> why woudnlt i run..
+[07:17:07] [Async Chat Thread - #12/INFO]: <EnderGoat2> and get free stuff
+[07:17:12] [Async Chat Thread - #12/INFO]: <TabsALT> .
+[07:17:20] [Server thread/INFO]: Susan has made the advancement [Ice Bucket Challenge]
+[07:17:21] [Async Chat Thread - #12/INFO]: <TabsALT> leave me alone
+[07:17:29] [Async Chat Thread - #12/INFO]: <EnderGoat2> give me a tax
+[07:17:32] [Async Chat Thread - #12/INFO]: <TabsALT> liek what
+[07:17:35] [Async Chat Thread - #12/INFO]: <TabsALT> im broke asf
+[07:17:37] [Async Chat Thread - #12/INFO]: <EnderGoat2> loot
+[07:17:39] [Async Chat Thread - #12/INFO]: <TabsALT> LIKE WHGATR
+[07:17:42] [Async Chat Thread - #12/INFO]: <EnderGoat2> your sword maybe
+[07:17:43] [Async Chat Thread - #12/INFO]: <TabsALT> U WANT A SINGLE DIAMOND
+[07:17:50] [Async Chat Thread - #12/INFO]: <TabsALT> A STONE SWORD??
+[07:17:51] [Async Chat Thread - #12/INFO]: <EnderGoat2> yup
+[07:17:56] [Async Chat Thread - #12/INFO]: <TabsALT> U WANT A STONE SWORD}
+[07:17:57] [Async Chat Thread - #12/INFO]: <EnderGoat2> 1 diamond's good
+[07:18:03] [Async Chat Thread - #12/INFO]: <TabsALT> hmmmmm
+[07:18:06] [Async Chat Thread - #12/INFO]: <TabsALT> wait
+[07:18:13] [Async Chat Thread - #12/INFO]: <TabsALT> the diamond is in my base
+[07:18:22] [Async Chat Thread - #12/INFO]: <TabsALT> so i have to get to my base first
+[07:18:25] [Async Chat Thread - #12/INFO]: <EnderGoat2> log on again
+[07:18:29] [Async Chat Thread - #12/INFO]: <EnderGoat2> but dont run
+[07:18:33] [Async Chat Thread - #12/INFO]: <TabsALT> ok fine
+[07:18:35] [Server thread/INFO]: TabsALT lost connection: Disconnected
+[07:18:35] [Server thread/INFO]: TabsALT left the game
+[07:18:41] [User Authenticator #28/INFO]: UUID of player TabsOCE is a50d8cda-9b22-3d91-895d-112cc113ac2e
+[07:18:41] [Server thread/INFO]: TabsOCE[/0:0:0:0:0:0:0:1%0:42422] logged in with entity id 347968 at ([world]300.0, 69.0, 300.0)
+[07:18:45] [Craft Scheduler Thread - 134/INFO]: [AuthMe] The user TabsOCE has 26 accounts:
+[07:18:45] [Craft Scheduler Thread - 134/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R, tabsalt.
+[07:18:45] [Craft Scheduler Thread - 134/INFO]: [AuthMe] TabsOCE logged in 0:0:0:0:0:0:0:1%0
+[07:18:54] [Async Chat Thread - #12/INFO]: <TabsOCE> what
+[07:18:57] [Async Chat Thread - #12/INFO]: <EnderGoat2> hold your sword
+[07:18:58] [Async Chat Thread - #12/INFO]: <balls2> poo
+[07:19:04] [Async Chat Thread - #12/INFO]: <TabsOCE> ?
+[07:19:06] [Async Chat Thread - #12/INFO]: <EnderGoat2> hmm
+[07:19:10] [Async Chat Thread - #12/INFO]: <TabsOCE> its a stone swrod...
+[07:19:11] [Async Chat Thread - #12/INFO]: <EnderGoat2> you got ingots?
+[07:19:23] [Async Chat Thread - #12/INFO]: <TabsOCE> i got 22 iron ore
+[07:19:26] [Async Chat Thread - #12/INFO]: <TabsOCE> and 9 ingots
+[07:19:26] [Async Chat Thread - #12/INFO]: <EnderGoat2> bet
+[07:19:34] [Async Chat Thread - #12/INFO]: <EnderGoat2> drop it
+[07:19:38] [Async Chat Thread - #12/INFO]: <TabsOCE> all of it?
+[07:19:48] [Async Chat Thread - #12/INFO]: <TabsOCE> i just needed quartz
+[07:19:49] [Async Chat Thread - #12/INFO]: <EnderGoat2> you can keep 5
+[07:19:52] [Async Chat Thread - #12/INFO]: <TabsOCE> and u showed up
+[07:20:01] [Async Chat Thread - #12/INFO]: <TabsOCE> i dont need it tbh
+[07:20:03] [Async Chat Thread - #12/INFO]: <EnderGoat2> ty
+[07:20:19] [Async Chat Thread - #12/INFO]: <TabsOCE> WHERES MY PORTAL
+[07:20:21] [Async Chat Thread - #12/INFO]: <TabsOCE> WTF
+[07:20:33] [Async Chat Thread - #12/INFO]: <EnderGoat2> you linked to mihirs
+[07:20:35] [Async Chat Thread - #12/INFO]: <TabsOCE> where is it...
+[07:20:41] [Async Chat Thread - #12/INFO]: <TabsOCE> nvm
+[07:20:41] [Async Chat Thread - #12/INFO]: <EnderGoat2> its this one
+[07:20:47] [Async Chat Thread - #12/INFO]: <TabsOCE> u still want a diamond tho?
+[07:20:50] [Async Chat Thread - #12/INFO]: <TabsOCE> i dont rly need it
+[07:20:52] [Async Chat Thread - #12/INFO]: <EnderGoat2> nah
+[07:21:07] [Async Chat Thread - #12/INFO]: <TabsOCE> huh
+[07:21:14] [Server thread/INFO]: TabsOCE issued server command: /msg EnderGoat2 can we team?
+[07:21:18] [Async Chat Thread - #12/INFO]: <EnderGoat2> linked to mihirs
+[07:21:22] [Async Chat Thread - #12/INFO]: <EnderGoat2> like i said
+[07:21:32] [Async Chat Thread - #12/INFO]: <Susan> wtf why can't I mine in nether
+[07:21:47] [Async Chat Thread - #12/INFO]: <EnderGoat2> lag?
+[07:21:52] [Async Chat Thread - #12/INFO]: <balls2> nope
+[07:21:52] [Async Chat Thread - #12/INFO]: <TabsOCE> josh team?
+[07:22:06] [Async Chat Thread - #12/INFO]: <Susan> no there isn't lag
+[07:22:28] [Async Chat Thread - #12/INFO]: <Susan> spawn prot?
+[07:22:33] [Async Chat Thread - #12/INFO]: <EnderGoat2> maybe
+[07:22:41] [Async Chat Thread - #12/INFO]: <EnderGoat2> shouldnt be
+[07:22:58] [Async Chat Thread - #12/INFO]: <Susan> wait tf I mined last time I was here
+[07:23:03] [Async Chat Thread - #12/INFO]: <TabsOCE> josh how i get outua here
+[07:23:03] [Server thread/INFO]: Susan lost connection: Disconnected
+[07:23:03] [Server thread/INFO]: Susan left the game
+[07:23:06] [User Authenticator #29/INFO]: UUID of player Susan is f483b826-77f9-3d2a-b999-b063d0276d33
+[07:23:06] [Server thread/INFO]: Susan[/0:0:0:0:0:0:0:1%0:42822] logged in with entity id 365737 at ([world]300.0, 69.0, 300.0)
+[07:23:10] [Craft Scheduler Thread - 138/INFO]: [AuthMe] The user Susan has 26 accounts:
+[07:23:10] [Craft Scheduler Thread - 138/INFO]: [AuthMe] EnderGoat2, cowwithop, bobsta00, erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R, tabsalt.
+[07:23:10] [Craft Scheduler Thread - 138/INFO]: [AuthMe] Susan logged in 0:0:0:0:0:0:0:1%0
+[07:23:15] [Async Chat Thread - #12/INFO]: <Susan> ok it works now
+[07:24:26] [Server thread/INFO]: EnderGoat2 lost connection: Disconnected
+[07:24:26] [Server thread/INFO]: EnderGoat2 left the game
+[07:27:13] [User Authenticator #30/INFO]: UUID of player zack is 01731fe7-2fef-3eda-84c2-c4824ffb8fe7
+[07:27:13] [Server thread/INFO]: zack[/0:0:0:0:0:0:0:1%0:34972] logged in with entity id 368175 at ([world]300.0, 69.0, 300.0)
+[07:27:19] [User Authenticator #30/INFO]: UUID of player Erebus is 237d91fc-4257-3fca-bd4b-8180818c9ee7
+[07:27:19] [Server thread/INFO]: Erebus[/0:0:0:0:0:0:0:1%0:53382] logged in with entity id 368352 at ([world]300.0, 69.0, 300.0)
+[07:27:19] [Async Chat Thread - #13/INFO]: <balls2> poo
+[07:27:25] [Craft Scheduler Thread - 142/INFO]: [AuthMe] The user Erebus has 26 accounts:
+[07:27:25] [Craft Scheduler Thread - 142/INFO]: [AuthMe] endergoat2, cowwithop, bobsta00, Erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R, tabsalt.
+[07:27:25] [Craft Scheduler Thread - 142/INFO]: [AuthMe] Erebus logged in 0:0:0:0:0:0:0:1%0
+[07:27:25] [Craft Scheduler Thread - 143/INFO]: [AuthMe] The user zack has 26 accounts:
+[07:27:25] [Craft Scheduler Thread - 143/INFO]: [AuthMe] endergoat2, cowwithop, bobsta00, Erebus, TabsOCE, DeathReaperXDlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, W4T3R, tabsalt.
+[07:27:25] [Craft Scheduler Thread - 143/INFO]: [AuthMe] zack logged in 0:0:0:0:0:0:0:1%0
+[07:27:26] [Async Chat Thread - #13/INFO]: <Erebus> ola
+[07:27:31] [Async Chat Thread - #13/INFO]: <Erebus> henewy
+[07:27:36] [Async Chat Thread - #13/INFO]: <Susan> I MADE MY PORTAL WORK
+[07:27:40] [Async Chat Thread - #13/INFO]: <Erebus> oh no zack is here
+[07:27:46] [Async Chat Thread - #13/INFO]: <zack> gang gang
+[07:27:46] [Async Chat Thread - #13/INFO]: <Erebus> there r enough player
+[07:27:47] [Async Chat Thread - #13/INFO]: <balls2> im gonna touch you sinmon
+[07:27:47] [Async Chat Thread - #13/INFO]: <TabsOCE> zack is gay
+[07:27:53] [Async Chat Thread - #13/INFO]: <Erebus> stop inviting more monkeys
+[07:27:54] [Async Chat Thread - #13/INFO]: <balls2> simon
+[07:28:06] [Async Chat Thread - #13/INFO]: <zack> tabsoce is a fag
+[07:28:06] [Async Chat Thread - #13/INFO]: <balls2> look whos talking
+[07:28:07] [Async Chat Thread - #13/INFO]: <Susan> yeah, what?
+[07:28:07] [Async Chat Thread - #13/INFO]: <Erebus> its too chaotic
+[07:28:15] [Async Chat Thread - #13/INFO]: <TabsOCE> zack is a jittleyang
+[07:28:19] [Async Chat Thread - #13/INFO]: <Erebus> shut
+[07:28:19] [Async Chat Thread - #13/INFO]: <balls2> im gonna touch you simon
+[07:28:23] [Async Chat Thread - #13/INFO]: <Erebus> HENRY
+[07:28:26] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> wut
+[07:28:29] [Async Chat Thread - #13/INFO]: <Erebus> wya
+[07:28:33] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> nether
+[07:28:34] [Async Chat Thread - #13/INFO]: <TabsOCE> up ur mum
+[07:28:40] [Async Chat Thread - #13/INFO]: <Erebus> did u do my stuff?
+[07:28:42] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> no
+[07:28:48] [Server thread/INFO]: balls2 lost connection: Disconnected
+[07:28:48] [Server thread/INFO]: balls2 left the game
+[07:28:57] [Async Chat Thread - #13/INFO]: <Erebus> the only reason i mined is cus u were meant to enchant
+[07:29:06] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> and im trying to find a fort
+[07:29:09] [Server thread/INFO]: zack lost connection: Disconnected
+[07:29:09] [Server thread/INFO]: zack left the game
+[07:29:10] [Async Chat Thread - #13/INFO]: <Erebus> so?
+[07:29:14] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> nether warts
+[07:29:16] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> +potions
+[07:29:20] [Async Chat Thread - #13/INFO]: <Erebus> shouldve finish me stuff first
+[07:29:24] [Async Chat Thread - #13/INFO]: <Susan> yo can I come?
+[07:29:29] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> oh
+[07:29:31] [Async Chat Thread - #13/INFO]: <Susan> hunger reset*
+[07:29:31] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> found a fort
+[07:29:32] [Server thread/INFO]: Susan tried to swim in lava
+[07:29:35] [Async Chat Thread - #13/INFO]: <Erebus> nice
+[07:29:37] [Async Chat Thread - #13/INFO]: <Erebus> now
+[07:29:44] [Async Chat Thread - #13/INFO]: <Erebus> dont die like a retard again
+[07:29:47] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> bruh
+[07:29:50] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> I HAVE FULL PROT 4
+[07:29:52] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> WTF U MEAN
+[07:29:55] [Async Chat Thread - #13/INFO]: <Erebus> ye but its u
+[07:29:58] [Server thread/INFO]: TabsOCE lost connection: Disconnected
+[07:29:58] [Server thread/INFO]: TabsOCE left the game
+[07:30:01] [Async Chat Thread - #13/INFO]: <Erebus> lava boi
+[07:30:08] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> i also maxed out my axe
+[07:30:08] [Server thread/INFO]: W4T3R lost connection: Disconnected
+[07:30:08] [Server thread/INFO]: W4T3R left the game
+[07:30:09] [Async Chat Thread - #13/INFO]: <DeathReaperXDlol> kinda
+[07:30:22] [Async Chat Thread - #13/INFO]: <Erebus> now after u come back u do my stuff
+[07:30:26] [Async Chat Thread - #13/INFO]: <Erebus> u promised
+[07:30:28] [Async Chat Thread - #13/INFO]: <Erebus> u gotta
+[07:30:38] [Server thread/INFO]: DeathReaperXDlol lost connection: Disconnected
+[07:30:38] [Server thread/INFO]: DeathReaperXDlol left the game
+[07:30:42] [Async Chat Thread - #13/INFO]: <Erebus> and he left
+[07:32:28] [User Authenticator #31/INFO]: UUID of player zack is 01731fe7-2fef-3eda-84c2-c4824ffb8fe7
+[07:32:28] [Server thread/INFO]: zack[/0:0:0:0:0:0:0:1%0:50846] logged in with entity id 378961 at ([world]300.0, 69.0, 300.0)
+[07:32:50] [Craft Scheduler Thread - 151/INFO]: [AuthMe] The user zack has 26 accounts:
+[07:32:50] [Craft Scheduler Thread - 151/INFO]: [AuthMe] endergoat2, cowwithop, bobsta00, Erebus, tabsoce, deathreaperxdlol, ddp_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, w4t3r, tabsalt.
+[07:32:50] [Craft Scheduler Thread - 151/INFO]: [AuthMe] zack logged in 0:0:0:0:0:0:0:1%0
+[07:34:13] [Server thread/INFO]: zack has made the advancement [Stone Age]
+[07:34:33] [Async Chat Thread - #14/INFO]: <Susan> will he progress fast or slow guys?
+[07:34:44] [Async Chat Thread - #14/INFO]: <Erebus> really slow
+[07:34:49] [Server thread/INFO]: zack has made the advancement [Getting an Upgrade]
+[07:34:50] [Async Chat Thread - #14/INFO]: <Erebus> hes acoustic
+[07:34:58] [Async Chat Thread - #14/INFO]: <zack> shut up lil bro
+[07:35:23] [Async Chat Thread - #14/INFO]: <Erebus> r u the monkey who keeps on saying that guy says the n word?
+[07:35:28] [Async Chat Thread - #14/INFO]: <Erebus> or a different one?
+[07:37:11] [Async Chat Thread - #15/INFO]: <Susan> can I get fort coords or are you keeping them?
+[07:37:46] [Server thread/INFO]: Erebus lost connection: Timed out
+[07:37:46] [Server thread/INFO]: Erebus left the game
+[07:39:46] [User Authenticator #32/INFO]: UUID of player DDP_132 is f78cf329-0339-3ad4-ac6a-677f64f467f9
+[07:39:46] [Server thread/INFO]: DDP_132[/0:0:0:0:0:0:0:1%0:53840] logged in with entity id 389362 at ([world]300.0, 69.0, 300.0)
+[07:39:51] [Craft Scheduler Thread - 155/INFO]: [AuthMe] The user DDP_132 has 26 accounts:
+[07:39:51] [Craft Scheduler Thread - 155/INFO]: [AuthMe] endergoat2, cowwithop, bobsta00, erebus, tabsoce, deathreaperxdlol, DDP_132, big_nuzzy, deathbringerxd, damboi, bob_keeper, bob_keeper2, darkemperor, ryangoslingv2, tungtungsahur, balls, hellfire, _billiam_, gyatsniffer62, craig, zack, balls2, applemuncher, Susan, w4t3r, tabsalt.
+[07:39:51] [Craft Scheduler Thread - 155/INFO]: [AuthMe] DDP_132 logged in 0:0:0:0:0:0:0:1%0
+[07:39:53] [Async Chat Thread - #16/INFO]: <DDP_132> yo
+[07:39:56] [Async Chat Thread - #16/INFO]: <Susan> hi
+[07:40:01] [Async Chat Thread - #16/INFO]: <zack> shut up dom
+[07:40:05] [Async Chat Thread - #16/INFO]: <DDP_132> whos susan?
+[07:40:08] [Async Chat Thread - #16/INFO]: <Susan> simon
+[07:40:10] [Async Chat Thread - #16/INFO]: <DDP_132> oh ok
+[07:41:05] [Async Chat Thread - #16/INFO]: <Susan> do we want day or nah?
+[07:41:12] [Async Chat Thread - #16/INFO]: <zack> yes
+[07:41:30] [Async Chat Thread - #16/INFO]: <Susan> oh nvm they couldn't get the command working
+[07:41:40] [Async Chat Thread - #16/INFO]: <Susan> they were trying to make it so 1 player could sleep
+[07:43:54] [Async Chat Thread - #17/INFO]: <Susan> are there planned times or smth? bc there were a lot of ppl for a while
+[07:44:11] [Async Chat Thread - #17/INFO]: <DDP_132> no people just hop on when they want
+[07:44:46] [Server thread/INFO]: zack lost connection: Disconnected
+[07:44:46] [Server thread/INFO]: zack left the game
+[07:44:51] [Async Chat Thread - #17/INFO]: <Susan> alr bye
+[07:44:58] [Server thread/INFO]: Susan lost connection: Disconnected
+[07:44:58] [Server thread/INFO]: Susan left the game
