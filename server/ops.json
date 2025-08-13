@@ -1,7 +1,19 @@
 [
   {
+    "uuid": "8667ba71-b85a-4004-af54-457a9734eed7",
+    "name": "Steve",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
     "uuid": "9bb52346-f1a8-3a9e-9ca9-33e1549b9a07",
     "name": "CowWithOp",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "53909932-f794-33c0-9329-948045a4c1ce",
+    "name": "steve",
     "level": 4,
     "bypassesPlayerLimit": false
   }

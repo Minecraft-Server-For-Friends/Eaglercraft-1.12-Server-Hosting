@@ -1,0 +1,7 @@
+# Staff Vanish
+# Version 1.0
+# Author: capitalizaton
+
+prefix: '&7(&c&l!&7)'
+vanish: '&7You are now invisible to all normal players.'
+unvanish: '&7You are now visible to all normal players.'

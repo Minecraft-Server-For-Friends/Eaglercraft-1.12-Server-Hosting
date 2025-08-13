@@ -289,6 +289,7 @@
       "bread": "2025-05-16 15:03:52 +0000",
       "golden_apple": "2025-05-16 16:51:32 +0000",
       "rotten_flesh": "2025-05-18 06:30:39 +0000",
+      "cooked_chicken": "2025-05-23 09:39:25 +0000",
       "carrot": "2025-05-18 10:47:56 +0000"
     },
     "done": false
@@ -296,6 +297,12 @@
   "minecraft:recipes/tools/wooden_hoe": {
     "criteria": {
       "has_stick": "2025-05-16 11:37:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_wart_block": {
+    "criteria": {
+      "has_nether_wart": "2025-05-24 07:03:36 +0000"
     },
     "done": true
   },
@@ -546,6 +553,12 @@
     },
     "done": true
   },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2025-05-23 01:52:47 +0000"
+    },
+    "done": true
+  },
   "minecraft:husbandry/root": {
     "criteria": {
       "consumed_item": "2025-05-16 11:48:35 +0000"
@@ -669,6 +682,12 @@
   "minecraft:recipes/transportation/activator_rail": {
     "criteria": {
       "has_rail": "2025-05-19 00:31:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_nether_brick": {
+    "criteria": {
+      "has_nether_wart": "2025-05-24 07:03:36 +0000"
     },
     "done": true
   },
